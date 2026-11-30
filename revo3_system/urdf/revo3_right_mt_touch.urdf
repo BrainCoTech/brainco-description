@@ -1473,7 +1473,7 @@
   <joint name="right_middle_fingertip_1_joint" type="fixed">
     <parent link="right_middle_DIP_link" />
     <child link="right_middle_fingertip_1_link" />
-    <origin rpy="0 0 0" xyz="-0.0029836331545370805 -0.0036066173626019393 0.02758662268793638" />
+    <origin rpy="0 0 0" xyz="-0.0031167329837076541 -0.0033114047645842418 0.026874113425504359" />
   </joint>
   <link name="right_middle_fingertip_2_link">
     <visual name="right_middle_fingertip_2_link_marker">
@@ -1487,7 +1487,7 @@
   <joint name="right_middle_fingertip_2_joint" type="fixed">
     <parent link="right_middle_DIP_link" />
     <child link="right_middle_fingertip_2_link" />
-    <origin rpy="0 0 0" xyz="-0.0025827511369770385 0.00061418797933543608 0.028229979609302736" />
+    <origin rpy="0 0 0" xyz="-0.0026227115475208618 0.00062331158576039124 0.028041085376453667" />
   </joint>
   <link name="right_middle_fingertip_3_link">
     <visual name="right_middle_fingertip_3_link_marker">
@@ -1501,7 +1501,7 @@
   <joint name="right_middle_fingertip_3_joint" type="fixed">
     <parent link="right_middle_DIP_link" />
     <child link="right_middle_fingertip_3_link" />
-    <origin rpy="0 0 0" xyz="-0.0027069389636331861 0.0048135402882945148 0.027399079674074539" />
+    <origin rpy="0 0 0" xyz="-0.0029670293173552197 0.0045230647740332162 0.026713966762579283" />
   </joint>
   <link name="right_middle_fingertip_4_link">
     <visual name="right_middle_fingertip_4_link_marker">
@@ -1515,7 +1515,7 @@
   <joint name="right_middle_fingertip_4_joint" type="fixed">
     <parent link="right_middle_DIP_link" />
     <child link="right_middle_fingertip_4_link" />
-    <origin rpy="0 0 0" xyz="0.0011770029368644167 -0.0043456017235003891 0.025394925241647243" />
+    <origin rpy="0 0 0" xyz="0.00058027132815095372 -0.0038434130393340295 0.024480874566673777" />
   </joint>
   <link name="right_middle_fingertip_5_link">
     <visual name="right_middle_fingertip_5_link_marker">
@@ -1529,7 +1529,7 @@
   <joint name="right_middle_fingertip_5_joint" type="fixed">
     <parent link="right_middle_DIP_link" />
     <child link="right_middle_fingertip_5_link" />
-    <origin rpy="0 0 0" xyz="0.0019269633150526076 0.00047707840132266838 0.025841210195301584" />
+    <origin rpy="0 0 0" xyz="0.0016805844262847563 0.00048969427205983011 0.025527129843541052" />
   </joint>
   <link name="right_middle_fingertip_6_link">
     <visual name="right_middle_fingertip_6_link_marker">
@@ -1543,7 +1543,7 @@
   <joint name="right_middle_fingertip_6_joint" type="fixed">
     <parent link="right_middle_DIP_link" />
     <child link="right_middle_fingertip_6_link" />
-    <origin rpy="0 0 0" xyz="0.0013487579450299457 0.0052928030640829113 0.025229540650870325" />
+    <origin rpy="0 0 0" xyz="0.00074572489070252445 0.0048152987175788045 0.024303879329598654" />
   </joint>
   <link name="right_middle_fingertip_7_link">
     <visual name="right_middle_fingertip_7_link_marker">
@@ -1557,7 +1557,7 @@
   <joint name="right_middle_fingertip_7_joint" type="fixed">
     <parent link="right_middle_DIP_link" />
     <child link="right_middle_fingertip_7_link" />
-    <origin rpy="0 0 0" xyz="0.0045705970537764148 -0.004724610026964832 0.021435718507099799" />
+    <origin rpy="0 0 0" xyz="0.0033873994373558223 -0.0042935982723423787 0.020753323679855051" />
   </joint>
   <link name="right_middle_fingertip_8_link">
     <visual name="right_middle_fingertip_8_link_marker">
@@ -1571,7 +1571,7 @@
   <joint name="right_middle_fingertip_8_joint" type="fixed">
     <parent link="right_middle_DIP_link" />
     <child link="right_middle_fingertip_8_link" />
-    <origin rpy="0 0 0" xyz="0.0051565129816083365 0.00032806246191996111 0.021415901871808446" />
+    <origin rpy="0 0 0" xyz="0.004871994670973003 0.00034186980556369373 0.021278771164986388" />
   </joint>
   <link name="right_middle_fingertip_9_link">
     <visual name="right_middle_fingertip_9_link_marker">
@@ -1585,7 +1585,7 @@
   <joint name="right_middle_fingertip_9_joint" type="fixed">
     <parent link="right_middle_DIP_link" />
     <child link="right_middle_fingertip_9_link" />
-    <origin rpy="0 0 0" xyz="0.0047644189167328019 0.0054183426050005389 0.021228386250533332" />
+    <origin rpy="0 0 0" xyz="0.0035650861218648098 0.0050053117079963787 0.020563241965365409" />
   </joint>
   <link name="right_middle_fingertip_10_link">
     <visual name="right_middle_fingertip_10_link_marker">
@@ -1599,7 +1599,7 @@
   <joint name="right_middle_fingertip_10_joint" type="fixed">
     <parent link="right_middle_DIP_link" />
     <child link="right_middle_fingertip_10_link" />
-    <origin rpy="0 0 0" xyz="-0.0020331065128646221 0.0084980997341237291 0.021443622991214828" />
+    <origin rpy="0 0 0" xyz="-0.0020585066151849315 0.0067397011635173254 0.021050539379378841" />
   </joint>
   <link name="right_middle_fingertip_11_link">
     <visual name="right_middle_fingertip_11_link_marker">
@@ -1613,7 +1613,7 @@
   <joint name="right_middle_fingertip_11_joint" type="fixed">
     <parent link="right_middle_DIP_link" />
     <child link="right_middle_fingertip_11_link" />
-    <origin rpy="0 0 0" xyz="0.0064583579774101637 -0.0053402721272234905 0.01551529336921606" />
+    <origin rpy="0 0 0" xyz="0.0044574605474144418 -0.0049066242830775441 0.015221416200497967" />
   </joint>
   <link name="right_middle_fingertip_12_link">
     <visual name="right_middle_fingertip_12_link_marker">
@@ -1627,7 +1627,7 @@
   <joint name="right_middle_fingertip_12_joint" type="fixed">
     <parent link="right_middle_DIP_link" />
     <child link="right_middle_fingertip_12_link" />
-    <origin rpy="0 0 0" xyz="0.0067061341527832408 0.00021830758504692675 0.016629509964685818" />
+    <origin rpy="0 0 0" xyz="0.0060920946974127267 0.0002200709417309217 0.016460837233718772" />
   </joint>
   <link name="right_middle_fingertip_13_link">
     <visual name="right_middle_fingertip_13_link_marker">
@@ -1641,7 +1641,7 @@
   <joint name="right_middle_fingertip_13_joint" type="fixed">
     <parent link="right_middle_DIP_link" />
     <child link="right_middle_fingertip_13_link" />
-    <origin rpy="0 0 0" xyz="0.0066695719795099567 0.0057196639967817195 0.015289177742801641" />
+    <origin rpy="0 0 0" xyz="0.0046534577729589873 0.0053505346134451043 0.015011746642096896" />
   </joint>
   <link name="right_middle_fingertip_14_link">
     <visual name="right_middle_fingertip_14_link_marker">
@@ -1655,7 +1655,7 @@
   <joint name="right_middle_fingertip_14_joint" type="fixed">
     <parent link="right_middle_DIP_link" />
     <child link="right_middle_fingertip_14_link" />
-    <origin rpy="0 0 0" xyz="-0.00023768974423029991 0.0089599199600614958 0.016171171465714979" />
+    <origin rpy="0 0 0" xyz="-0.00030906984430643415 0.0070351438731301869 0.016125805665693632" />
   </joint>
   <link name="right_middle_fingertip_15_link">
     <visual name="right_middle_fingertip_15_link_marker">
@@ -1669,7 +1669,7 @@
   <joint name="right_middle_fingertip_15_joint" type="fixed">
     <parent link="right_middle_DIP_link" />
     <child link="right_middle_fingertip_15_link" />
-    <origin rpy="0 0 0" xyz="0.0061788169474436133 -0.0053498238145748816 0.010707027895615562" />
+    <origin rpy="0 0 0" xyz="0.0044341046177468844 -0.0052502177462180246 0.012040001730056066" />
   </joint>
   <link name="right_middle_fingertip_16_link">
     <visual name="right_middle_fingertip_16_link_marker">
@@ -1683,7 +1683,7 @@
   <joint name="right_middle_fingertip_16_joint" type="fixed">
     <parent link="right_middle_DIP_link" />
     <child link="right_middle_fingertip_16_link" />
-    <origin rpy="0 0 0" xyz="0.0072224903297863543 0.00013190751025159674 0.013407841635280027" />
+    <origin rpy="0 0 0" xyz="0.0060739970993359173 0.0001550191927120366 0.013261549696334946" />
   </joint>
   <link name="right_middle_fingertip_17_link">
     <visual name="right_middle_fingertip_17_link_marker">
@@ -1697,7 +1697,7 @@
   <joint name="right_middle_fingertip_17_joint" type="fixed">
     <parent link="right_middle_DIP_link" />
     <child link="right_middle_fingertip_17_link" />
-    <origin rpy="0 0 0" xyz="0.0063747104122843113 0.0054937314092587987 0.010458500399652709" />
+    <origin rpy="0 0 0" xyz="0.0046407562401221229 0.0055645196616420228 0.011818934547680848" />
   </joint>
   <link name="right_middle_fingertip_18_link">
     <visual name="right_middle_fingertip_18_link_marker">
@@ -1711,7 +1711,7 @@
   <joint name="right_middle_fingertip_18_joint" type="fixed">
     <parent link="right_middle_DIP_link" />
     <child link="right_middle_fingertip_18_link" />
-    <origin rpy="0 0 0" xyz="-0.00030481051202373762 0.0090259821380461076 0.012939235515233655" />
+    <origin rpy="0 0 0" xyz="-0.00032177137714259341 0.0072491289213271574 0.012932993571277696" />
   </joint>
   <link name="right_middle_fingertip_19_link">
     <visual name="right_middle_fingertip_19_link_marker">
@@ -1725,7 +1725,7 @@
   <joint name="right_middle_fingertip_19_joint" type="fixed">
     <parent link="right_middle_DIP_link" />
     <child link="right_middle_fingertip_19_link" />
-    <origin rpy="0 0 0" xyz="-0.0023428324828900227 -0.0075413866791770173 0.021744988723160635" />
+    <origin rpy="0 0 0" xyz="-0.0022979401987017149 -0.00579062065358207 0.021306675320005131" />
   </joint>
   <link name="right_middle_fingertip_20_link">
     <visual name="right_middle_fingertip_20_link_marker">
@@ -1739,7 +1739,7 @@
   <joint name="right_middle_fingertip_20_joint" type="fixed">
     <parent link="right_middle_DIP_link" />
     <child link="right_middle_fingertip_20_link" />
-    <origin rpy="0 0 0" xyz="-0.00056993296808019803 -0.0082806289176557673 0.016503684219883158" />
+    <origin rpy="0 0 0" xyz="-0.00056490615179441688 -0.0063535847180388443 0.016399488547998692" />
   </joint>
   <link name="right_middle_fingertip_21_link">
     <visual name="right_middle_fingertip_21_link_marker">
@@ -1753,7 +1753,7 @@
   <joint name="right_middle_fingertip_21_joint" type="fixed">
     <parent link="right_middle_DIP_link" />
     <child link="right_middle_fingertip_21_link" />
-    <origin rpy="0 0 0" xyz="-0.00067681196455809337 -0.0084768487669860254 0.013284149135912304" />
+    <origin rpy="0 0 0" xyz="-0.00058826208146386949 -0.0066971781811827717 0.013218074077606057" />
   </joint>
   <link name="right_middle_fingerpad_41_link">
     <visual name="right_middle_fingerpad_41_link_marker">
@@ -4169,7 +4169,7 @@
   <joint name="right_index_fingertip_1_joint" type="fixed">
     <parent link="right_index_DIP_link" />
     <child link="right_index_fingertip_1_link" />
-    <origin rpy="0 0 0" xyz="-0.0030482055238639071 -0.0023375314092096977 0.027682690155597572" />
+    <origin rpy="0 0 0" xyz="-0.0032855153530797548 -0.00208597899994116 0.026976869337105275" />
   </joint>
   <link name="right_index_fingertip_2_link">
     <visual name="right_index_fingertip_2_link_marker">
@@ -4183,7 +4183,7 @@
   <joint name="right_index_fingertip_2_joint" type="fixed">
     <parent link="right_index_DIP_link" />
     <child link="right_index_fingertip_2_link" />
-    <origin rpy="0 0 0" xyz="-0.0026046900393142513 0.0018687868550962411 0.028172732546995205" />
+    <origin rpy="0 0 0" xyz="-0.0026439568441734979 0.0018716696132382166 0.027983494195547159" />
   </joint>
   <link name="right_index_fingertip_3_link">
     <visual name="right_index_fingertip_3_link_marker">
@@ -4197,7 +4197,7 @@
   <joint name="right_index_fingertip_3_joint" type="fixed">
     <parent link="right_index_DIP_link" />
     <child link="right_index_fingertip_3_link" />
-    <origin rpy="0 0 0" xyz="-0.0025674672662323048 0.0060322219577118863 0.027170342461913244" />
+    <origin rpy="0 0 0" xyz="-0.0028372891831533248 0.0057239919746946005 0.026496850828263863" />
   </joint>
   <link name="right_index_fingertip_4_link">
     <visual name="right_index_fingertip_4_link_marker">
@@ -4211,7 +4211,7 @@
   <joint name="right_index_fingertip_4_joint" type="fixed">
     <parent link="right_index_DIP_link" />
     <child link="right_index_fingertip_4_link" />
-    <origin rpy="0 0 0" xyz="0.00096817646428840661 -0.0033423078535462364 0.025555105457881894" />
+    <origin rpy="0 0 0" xyz="0.00039254303777154931 -0.00285570414304373 0.024619354628925449" />
   </joint>
   <link name="right_index_fingertip_5_link">
     <visual name="right_index_fingertip_5_link_marker">
@@ -4225,7 +4225,7 @@
   <joint name="right_index_fingertip_5_joint" type="fixed">
     <parent link="right_index_DIP_link" />
     <child link="right_index_fingertip_5_link" />
-    <origin rpy="0 0 0" xyz="0.0019005201759031577 0.0014626552252136465 0.025806152104814045" />
+    <origin rpy="0 0 0" xyz="0.0016553264892679191 0.0014717344402088717 0.025491026157172136" />
   </joint>
   <link name="right_index_fingertip_6_link">
     <visual name="right_index_fingertip_6_link_marker">
@@ -4239,7 +4239,7 @@
   <joint name="right_index_fingertip_6_joint" type="fixed">
     <parent link="right_index_DIP_link" />
     <child link="right_index_fingertip_6_link" />
-    <origin rpy="0 0 0" xyz="0.0015071564849620436 0.0062677425365444822 0.024996129662415933" />
+    <origin rpy="0 0 0" xyz="0.00088792580595198865 0.0057759316257707249 0.024088834740399689" />
   </joint>
   <link name="right_index_fingertip_7_link">
     <visual name="right_index_fingertip_7_link_marker">
@@ -4253,7 +4253,7 @@
   <joint name="right_index_fingertip_7_joint" type="fixed">
     <parent link="right_index_DIP_link" />
     <child link="right_index_fingertip_7_link" />
-    <origin rpy="0 0 0" xyz="0.0043515056294786596 -0.004011942225272104 0.02162570354153151" />
+    <origin rpy="0 0 0" xyz="0.0031867193176621034 -0.0035646422153360127 0.020922429378682827" />
   </joint>
   <link name="right_index_fingertip_8_link">
     <visual name="right_index_fingertip_8_link_marker">
@@ -4267,7 +4267,7 @@
   <joint name="right_index_fingertip_8_joint" type="fixed">
     <parent link="right_index_DIP_link" />
     <child link="right_index_fingertip_8_link" />
-    <origin rpy="0 0 0" xyz="0.0051294439615400186 0.0010097640139733952 0.021401103737313076" />
+    <origin rpy="0 0 0" xyz="0.0048458914099074341 0.0010287346702301109 0.02126260451601214" />
   </joint>
   <link name="right_index_fingertip_9_link">
     <visual name="right_index_fingertip_9_link_marker">
@@ -4281,7 +4281,7 @@
   <joint name="right_index_fingertip_9_joint" type="fixed">
     <parent link="right_index_DIP_link" />
     <child link="right_index_fingertip_9_link" />
-    <origin rpy="0 0 0" xyz="0.0049318202748087764 0.0060992747425975408 0.021004243374314197" />
+    <origin rpy="0 0 0" xyz="0.003718729147363823 0.0057051898625377628 0.020352684499283513" />
   </joint>
   <link name="right_index_fingertip_10_link">
     <visual name="right_index_fingertip_10_link_marker">
@@ -4295,7 +4295,7 @@
   <joint name="right_index_fingertip_10_joint" type="fixed">
     <parent link="right_index_DIP_link" />
     <child link="right_index_fingertip_10_link" />
-    <origin rpy="0 0 0" xyz="-0.0017438569460060463 0.0094412518184980795 0.021071357242814004" />
+    <origin rpy="0 0 0" xyz="-0.0018355394916450534 0.0076704486361575258 0.020750451596663444" />
   </joint>
   <link name="right_index_fingertip_11_link">
     <visual name="right_index_fingertip_11_link_marker">
@@ -4309,7 +4309,7 @@
   <joint name="right_index_fingertip_11_joint" type="fixed">
     <parent link="right_index_DIP_link" />
     <child link="right_index_fingertip_11_link" />
-    <origin rpy="0 0 0" xyz="0.0062243422544519013 -0.0049410927554824277 0.015741550275850141" />
+    <origin rpy="0 0 0" xyz="0.0042419068139301387 -0.0044441681112572379 0.015423716295116074" />
   </joint>
   <link name="right_index_fingertip_12_link">
     <visual name="right_index_fingertip_12_link_marker">
@@ -4323,7 +4323,7 @@
   <joint name="right_index_fingertip_12_joint" type="fixed">
     <parent link="right_index_DIP_link" />
     <child link="right_index_fingertip_12_link" />
-    <origin rpy="0 0 0" xyz="0.0066817677315158539 0.00064507323992091248 0.016628240430993063" />
+    <origin rpy="0 0 0" xyz="0.0060685225023635438 0.00066324282196753709 0.016457653389890026" />
   </joint>
   <link name="right_index_fingertip_13_link">
     <visual name="right_index_fingertip_13_link_marker">
@@ -4337,7 +4337,7 @@
   <joint name="right_index_fingertip_13_joint" type="fixed">
     <parent link="right_index_DIP_link" />
     <child link="right_index_fingertip_13_link" />
-    <origin rpy="0 0 0" xyz="0.0068569824308066093 0.0060842681679509902 0.015063868780925416" />
+    <origin rpy="0 0 0" xyz="0.0048287400416128362 0.005780916416699311 0.014795259436066938" />
   </joint>
   <link name="right_index_fingertip_14_link">
     <visual name="right_index_fingertip_14_link_marker">
@@ -4351,7 +4351,7 @@
   <joint name="right_index_fingertip_14_joint" type="fixed">
     <parent link="right_index_DIP_link" />
     <child link="right_index_fingertip_14_link" />
-    <origin rpy="0 0 0" xyz="7.6665777732780153e-05 0.0096179795880188615 0.015790252390957743" />
+    <origin rpy="0 0 0" xyz="-6.7887815775761161E-05 0.0076970614869669718 0.015823432531382603" />
   </joint>
   <link name="right_index_fingertip_15_link">
     <visual name="right_index_fingertip_15_link_marker">
@@ -4365,7 +4365,7 @@
   <joint name="right_index_fingertip_15_joint" type="fixed">
     <parent link="right_index_DIP_link" />
     <child link="right_index_fingertip_15_link" />
-    <origin rpy="0 0 0" xyz="0.005952674011242132 -0.0051371535888559486 0.010936813106517701" />
+    <origin rpy="0 0 0" xyz="0.0042108025020953432 -0.0049167787153276687 0.012258961685544245" />
   </joint>
   <link name="right_index_fingertip_16_link">
     <visual name="right_index_fingertip_16_link_marker">
@@ -4379,7 +4379,7 @@
   <joint name="right_index_fingertip_16_joint" type="fixed">
     <parent link="right_index_DIP_link" />
     <child link="right_index_fingertip_16_link" />
-    <origin rpy="0 0 0" xyz="0.0071998435726781038 0.00040710291880512867 0.013414488932801366" />
+    <origin rpy="0 0 0" xyz="0.0060533104125748876 0.00046780599711453846 0.013263663245919433" />
   </joint>
   <link name="right_index_fingertip_17_link">
     <visual name="right_index_fingertip_17_link_marker">
@@ -4393,7 +4393,7 @@
   <joint name="right_index_fingertip_17_joint" type="fixed">
     <parent link="right_index_DIP_link" />
     <child link="right_index_fingertip_17_link" />
-    <origin rpy="0 0 0" xyz="0.0065618100248141884 0.0056717977633066879 0.010245552277153541" />
+    <origin rpy="0 0 0" xyz="0.0048295359470593626 0.0058641407633123685 0.011596341951244427" />
   </joint>
   <link name="right_index_fingertip_18_link">
     <visual name="right_index_fingertip_18_link_marker">
@@ -4407,7 +4407,7 @@
   <joint name="right_index_fingertip_18_joint" type="fixed">
     <parent link="right_index_DIP_link" />
     <child link="right_index_fingertip_18_link" />
-    <origin rpy="0 0 0" xyz="1.7513640189178829e-05 0.0095539739739780305 0.012558119245411614" />
+    <origin rpy="0 0 0" xyz="-6.709191032852873E-05 0.00778028583358005 0.012624515046560258" />
   </joint>
   <link name="right_index_fingertip_19_link">
     <visual name="right_index_fingertip_19_link_marker">
@@ -4421,7 +4421,7 @@
   <joint name="right_index_fingertip_19_joint" type="fixed">
     <parent link="right_index_DIP_link" />
     <child link="right_index_fingertip_19_link" />
-    <origin rpy="0 0 0" xyz="-0.002664683158894383 -0.0065490429447789197 0.022027609867389636" />
+    <origin rpy="0 0 0" xyz="-0.002552425061029 -0.0048206905803532749 0.021518185310413218" />
   </joint>
   <link name="right_index_fingertip_20_link">
     <visual name="right_index_fingertip_20_link_marker">
@@ -4435,7 +4435,7 @@
   <joint name="right_index_fingertip_20_joint" type="fixed">
     <parent link="right_index_DIP_link" />
     <child link="right_index_fingertip_20_link" />
-    <origin rpy="0 0 0" xyz="-0.00091246838774146181 -0.0075693671753117794 0.016826682295670858" />
+    <origin rpy="0 0 0" xyz="-0.00083388460815775941 -0.00564980024615809 0.016643760889532483" />
   </joint>
   <link name="right_index_fingertip_21_link">
     <visual name="right_index_fingertip_21_link_marker">
@@ -4449,7 +4449,7 @@
   <joint name="right_index_fingertip_21_joint" type="fixed">
     <parent link="right_index_DIP_link" />
     <child link="right_index_fingertip_21_link" />
-    <origin rpy="0 0 0" xyz="-0.0010213647364397038 -0.0078932277776175633 0.013617541233645947" />
+    <origin rpy="0 0 0" xyz="-0.00086498891999466088 -0.0061224108502298882 0.013479006280010003" />
   </joint>
   <link name="right_index_fingerpad_41_link">
     <visual name="right_index_fingerpad_41_link_marker">
@@ -5391,7 +5391,7 @@
   <joint name="right_ring_fingertip_1_joint" type="fixed">
     <parent link="right_ring_DIP_link" />
     <child link="right_ring_fingertip_1_link" />
-    <origin rpy="0 0 0" xyz="-0.0027535018921963994 -0.0048132799539609521 0.027392287971031937" />
+    <origin rpy="0 0 0" xyz="-0.0030120298353324328 -0.0045238190947286261 0.026708802580254792" />
   </joint>
   <link name="right_ring_fingertip_2_link">
     <visual name="right_ring_fingertip_2_link_marker">
@@ -5405,7 +5405,7 @@
   <joint name="right_ring_fingertip_2_joint" type="fixed">
     <parent link="right_ring_DIP_link" />
     <child link="right_ring_fingertip_2_link" />
-    <origin rpy="0 0 0" xyz="-0.0026296936258163447 -0.00063942681858918278 0.028225086583089171" />
+    <origin rpy="0 0 0" xyz="-0.0026698068977633969 -0.00062412027299974665 0.028036622610301015" />
   </joint>
   <link name="right_ring_fingertip_3_link">
     <visual name="right_ring_fingertip_3_link_marker">
@@ -5419,7 +5419,7 @@
   <joint name="right_ring_fingertip_3_joint" type="fixed">
     <parent link="right_ring_DIP_link" />
     <child link="right_ring_fingertip_3_link" />
-    <origin rpy="0 0 0" xyz="-0.0029135483702136282 0.003582597898623632 0.027565980436492998" />
+    <origin rpy="0 0 0" xyz="-0.003161733501516743 0.0033106504439009456 0.026868949242744744" />
   </joint>
   <link name="right_ring_fingertip_4_link">
     <visual name="right_ring_fingertip_4_link_marker">
@@ -5433,7 +5433,7 @@
   <joint name="right_ring_fingertip_4_joint" type="fixed">
     <parent link="right_ring_DIP_link" />
     <child link="right_ring_fingertip_4_link" />
-    <origin rpy="0 0 0" xyz="0.0013194198487001445 -0.005332121840377943 0.025199193118349061" />
+    <origin rpy="0 0 0" xyz="0.00070475536933335432 -0.0048161033066459989 0.024304942433831661" />
   </joint>
   <link name="right_ring_fingertip_5_link">
     <visual name="right_ring_fingertip_5_link_marker">
@@ -5447,7 +5447,7 @@
   <joint name="right_ring_fingertip_5_joint" type="fixed">
     <parent link="right_ring_DIP_link" />
     <child link="right_ring_fingertip_5_link" />
-    <origin rpy="0 0 0" xyz="0.0018841073801329671 -0.00050660702315813433 0.025843801635273667" />
+    <origin rpy="0 0 0" xyz="0.001637708225436716 -0.00049057018138822656 0.025529899633467079" />
   </joint>
   <link name="right_ring_fingertip_6_link">
     <visual name="right_ring_fingertip_6_link_marker">
@@ -5461,7 +5461,7 @@
   <joint name="right_ring_fingertip_6_joint" type="fixed">
     <parent link="right_ring_DIP_link" />
     <child link="right_ring_fingertip_6_link" />
-    <origin rpy="0 0 0" xyz="0.0011234900627427801 0.004307162805269096 0.025425809720289544" />
+    <origin rpy="0 0 0" xyz="0.00053930180695926488 0.0038426084502813408 0.024481937670363191" />
   </joint>
   <link name="right_ring_fingertip_7_link">
     <visual name="right_ring_fingertip_7_link_marker">
@@ -5475,7 +5475,7 @@
   <joint name="right_ring_fingertip_7_joint" type="fixed">
     <parent link="right_ring_DIP_link" />
     <child link="right_ring_fingertip_7_link" />
-    <origin rpy="0 0 0" xyz="0.0047285762840092969 -0.0054191931468641555 0.021236179556361368" />
+    <origin rpy="0 0 0" xyz="0.0035303861983492588 -0.0050060932350545449 0.0205690376137716" />
   </joint>
   <link name="right_ring_fingertip_8_link">
     <visual name="right_ring_fingertip_8_link_marker">
@@ -5489,7 +5489,7 @@
   <joint name="right_ring_fingertip_8_joint" type="fixed">
     <parent link="right_ring_DIP_link" />
     <child link="right_ring_fingertip_8_link" />
-    <origin rpy="0 0 0" xyz="0.0051209651927754361 -0.00035125790191775294 0.021424060412788215" />
+    <origin rpy="0 0 0" xyz="0.0048362515325994886 -0.00034271915811552242 0.021286909688679495" />
   </joint>
   <link name="right_ring_fingertip_9_link">
     <visual name="right_ring_fingertip_9_link_marker">
@@ -5503,7 +5503,7 @@
   <joint name="right_ring_fingertip_9_joint" type="fixed">
     <parent link="right_ring_DIP_link" />
     <child link="right_ring_fingertip_9_link" />
-    <origin rpy="0 0 0" xyz="0.004534782408778644 0.0047237554247797613 0.021443512322913166" />
+    <origin rpy="0 0 0" xyz="0.0033526995140565536 0.004292816745298 0.020759119327789344" />
   </joint>
   <link name="right_ring_fingertip_10_link">
     <visual name="right_ring_fingertip_10_link_marker">
@@ -5517,7 +5517,7 @@
   <joint name="right_ring_fingertip_10_joint" type="fixed">
     <parent link="right_ring_DIP_link" />
     <child link="right_ring_fingertip_10_link" />
-    <origin rpy="0 0 0" xyz="-0.0023756953507468202 0.0075305613503177764 0.021767568828583689" />
+    <origin rpy="0 0 0" xyz="-0.0023335097830159326 0.0057900166546663735 0.0213029732480646" />
   </joint>
   <link name="right_ring_fingertip_11_link">
     <visual name="right_ring_fingertip_11_link_marker">
@@ -5531,7 +5531,7 @@
   <joint name="right_ring_fingertip_11_joint" type="fixed">
     <parent link="right_ring_DIP_link" />
     <child link="right_ring_fingertip_11_link" />
-    <origin rpy="0 0 0" xyz="0.0066438085735896239 -0.0057198282157072018 0.01530021816888541" />
+    <origin rpy="0 0 0" xyz="0.00462806478230697 -0.0053511755855308388 0.015019366278730656" />
   </joint>
   <link name="right_ring_fingertip_12_link">
     <visual name="right_ring_fingertip_12_link_marker">
@@ -5545,7 +5545,7 @@
   <joint name="right_ring_fingertip_12_joint" type="fixed">
     <parent link="right_ring_DIP_link" />
     <child link="right_ring_fingertip_12_link" />
-    <origin rpy="0 0 0" xyz="0.0066779501884357481 -0.00020604076080323573 0.016641004771466211" />
+    <origin rpy="0 0 0" xyz="0.0060644427580696433 -0.00022080777601423719 0.016471034863437373" />
   </joint>
   <link name="right_ring_fingertip_13_link">
     <visual name="right_ring_fingertip_13_link_marker">
@@ -5559,7 +5559,7 @@
   <joint name="right_ring_fingertip_13_joint" type="fixed">
     <parent link="right_ring_DIP_link" />
     <child link="right_ring_fingertip_13_link" />
-    <origin rpy="0 0 0" xyz="0.0064323492177522897 0.0053401155402117411 0.015526260054047697" />
+    <origin rpy="0 0 0" xyz="0.0044320675569859622 0.0049059833110082461 0.015229035836537008" />
   </joint>
   <link name="right_ring_fingertip_14_link">
     <visual name="right_ring_fingertip_14_link_marker">
@@ -5573,7 +5573,7 @@
   <joint name="right_ring_fingertip_14_joint" type="fixed">
     <parent link="right_ring_DIP_link" />
     <child link="right_ring_fingertip_14_link" />
-    <origin rpy="0 0 0" xyz="-0.00059449769991452763 0.0082757127506486207 0.016522788901668556" />
+    <origin rpy="0 0 0" xyz="-0.00059222028702255163 0.006353078480639783 0.016398721028617919" />
   </joint>
   <link name="right_ring_fingertip_15_link">
     <visual name="right_ring_fingertip_15_link_marker">
@@ -5587,7 +5587,7 @@
   <joint name="right_ring_fingertip_15_joint" type="fixed">
     <parent link="right_ring_DIP_link" />
     <child link="right_ring_fingertip_15_link" />
-    <origin rpy="0 0 0" xyz="0.0063691560539020304 -0.0055434586295957343 0.010494898811670955" />
+    <origin rpy="0 0 0" xyz="0.0046207162842662 -0.0055650578619978464 0.011826530490361559" />
   </joint>
   <link name="right_ring_fingertip_16_link">
     <visual name="right_ring_fingertip_16_link_marker">
@@ -5601,7 +5601,7 @@
   <joint name="right_ring_fingertip_16_joint" type="fixed">
     <parent link="right_ring_DIP_link" />
     <child link="right_ring_fingertip_16_link" />
-    <origin rpy="0 0 0" xyz="0.007200124077714358 -0.00014089195469987534 0.013419774936805628" />
+    <origin rpy="0 0 0" xyz="0.006051718642517764 -0.0001556528626994319 0.013271723541586955" />
   </joint>
   <link name="right_ring_fingertip_17_link">
     <visual name="right_ring_fingertip_17_link_marker">
@@ -5615,7 +5615,7 @@
   <joint name="right_ring_fingertip_17_joint" type="fixed">
     <parent link="right_ring_DIP_link" />
     <child link="right_ring_fingertip_17_link" />
-    <origin rpy="0 0 0" xyz="0.006150674790183633 0.0053007608448063671 0.010689666041144186" />
+    <origin rpy="0 0 0" xyz="0.0044140646621254 0.0052496795458791042 0.012047597672129234" />
   </joint>
   <link name="right_ring_fingertip_18_link">
     <visual name="right_ring_fingertip_18_link_marker">
@@ -5629,7 +5629,7 @@
   <joint name="right_ring_fingertip_18_joint" type="fixed">
     <parent link="right_ring_DIP_link" />
     <child link="right_ring_fingertip_18_link" />
-    <origin rpy="0 0 0" xyz="-0.00066119176081748908 0.0084712400668510834 0.013296089749853801" />
+    <origin rpy="0 0 0" xyz="-0.00061022318188241019 0.0066967747155107131 0.013217282864210311" />
   </joint>
   <link name="right_ring_fingertip_19_link">
     <visual name="right_ring_fingertip_19_link_marker">
@@ -5643,7 +5643,7 @@
   <joint name="right_ring_fingertip_19_joint" type="fixed">
     <parent link="right_ring_DIP_link" />
     <child link="right_ring_fingertip_19_link" />
-    <origin rpy="0 0 0" xyz="-0.002072409081310545 -0.0085079625506217782 0.021413212430879541" />
+    <origin rpy="0 0 0" xyz="-0.0020940761997651578 -0.0067403051624533618 0.021046837308184241" />
   </joint>
   <link name="right_ring_fingertip_20_link">
     <visual name="right_ring_fingertip_20_link_marker">
@@ -5657,7 +5657,7 @@
   <joint name="right_ring_fingertip_20_joint" type="fixed">
     <parent link="right_ring_DIP_link" />
     <child link="right_ring_fingertip_20_link" />
-    <origin rpy="0 0 0" xyz="-0.0002678464650523989 -0.0089641310255255055 0.016150475913713325" />
+    <origin rpy="0 0 0" xyz="-0.0003363839798196681 -0.0070356501105497682 0.016125038147050019" />
   </joint>
   <link name="right_ring_fingertip_21_link">
     <visual name="right_ring_fingertip_21_link_marker">
@@ -5671,7 +5671,7 @@
   <joint name="right_ring_fingertip_21_joint" type="fixed">
     <parent link="right_ring_DIP_link" />
     <child link="right_ring_fingertip_21_link" />
-    <origin rpy="0 0 0" xyz="-0.00036425517884076681 -0.0090324979618479177 0.012925360534135011" />
+    <origin rpy="0 0 0" xyz="-0.0003437324778622448 -0.0072495323870223095 0.012932202358729994" />
   </joint>
   <link name="right_ring_fingerpad_41_link">
     <visual name="right_ring_fingerpad_41_link_marker">
@@ -6613,7 +6613,7 @@
   <joint name="right_little_fingertip_1_joint" type="fixed">
     <parent link="right_little_DIP_link" />
     <child link="right_little_fingertip_1_link" />
-    <origin rpy="0 0 0" xyz="-0.00265084110637744 -0.0060353325806276684 0.027159429507579519" />
+    <origin rpy="0 0 0" xyz="-0.0029181473190438914 -0.0057280389428608774 0.026487192831731232" />
   </joint>
   <link name="right_little_fingertip_2_link">
     <visual name="right_little_fingertip_2_link_marker">
@@ -6627,7 +6627,7 @@
   <joint name="right_little_fingertip_2_joint" type="fixed">
     <parent link="right_little_DIP_link" />
     <child link="right_little_fingertip_2_link" />
-    <origin rpy="0 0 0" xyz="-0.0026884871280093486 -0.0018975151295479512 0.028162942543829228" />
+    <origin rpy="0 0 0" xyz="-0.0027285816825244795 -0.001876009131640613 0.027975078806631609" />
   </joint>
   <link name="right_little_fingertip_3_link">
     <visual name="right_little_fingertip_3_link_marker">
@@ -6641,7 +6641,7 @@
   <joint name="right_little_fingertip_3_joint" type="fixed">
     <parent link="right_little_DIP_link" />
     <child link="right_little_fingertip_3_link" />
-    <origin rpy="0 0 0" xyz="-0.0031308148088435711 0.0023342259630268689 0.0276759173547165" />
+    <origin rpy="0 0 0" xyz="-0.0033663734888207657 0.0020819320318059345 0.026967211340207381" />
   </joint>
   <link name="right_little_fingertip_4_link">
     <visual name="right_little_fingertip_4_link_marker">
@@ -6655,7 +6655,7 @@
   <joint name="right_little_fingertip_4_joint" type="fixed">
     <parent link="right_little_DIP_link" />
     <child link="right_little_fingertip_4_link" />
-    <origin rpy="0 0 0" xyz="0.0014454563675727213 -0.0063088899992921194 0.02496557710248698" />
+    <origin rpy="0 0 0" xyz="0.000814294442351305 -0.0057802536175724853 0.024090399547516267" />
   </joint>
   <link name="right_little_fingertip_5_link">
     <visual name="right_little_fingertip_5_link_marker">
@@ -6669,7 +6669,7 @@
   <joint name="right_little_fingertip_5_joint" type="fixed">
     <parent link="right_little_DIP_link" />
     <child link="right_little_fingertip_5_link" />
-    <origin rpy="0 0 0" xyz="0.0018241494429811129 -0.0014960071879296655 0.025809751164935529" />
+    <origin rpy="0 0 0" xyz="0.001578263731643909 -0.0014764408496154846 0.0254956413678947" />
   </joint>
   <link name="right_little_fingertip_6_link">
     <visual name="right_little_fingertip_6_link_marker">
@@ -6683,7 +6683,7 @@
   <joint name="right_little_fingertip_6_joint" type="fixed">
     <parent link="right_little_DIP_link" />
     <child link="right_little_fingertip_6_link" />
-    <origin rpy="0 0 0" xyz="0.00088156410432618185 0.0032958235138448172 0.025587556798964128" />
+    <origin rpy="0 0 0" xyz="0.00031891167432792841 0.0028513821512796758 0.024620919435575817" />
   </joint>
   <link name="right_little_fingertip_7_link">
     <visual name="right_little_fingertip_7_link_marker">
@@ -6697,7 +6697,7 @@
   <joint name="right_little_fingertip_7_joint" type="fixed">
     <parent link="right_little_DIP_link" />
     <child link="right_little_fingertip_7_link" />
-    <origin rpy="0 0 0" xyz="0.0048673809575786996 -0.0061038394350342515 0.021017948792974195" />
+    <origin rpy="0 0 0" xyz="0.003656351866446938 -0.0057093918370340058 0.020362805311882282" />
   </joint>
   <link name="right_little_fingertip_8_link">
     <visual name="right_little_fingertip_8_link_marker">
@@ -6711,7 +6711,7 @@
   <joint name="right_little_fingertip_8_joint" type="fixed">
     <parent link="right_little_DIP_link" />
     <child link="right_little_fingertip_8_link" />
-    <origin rpy="0 0 0" xyz="0.0050660481016256576 -0.0010366647594110476 0.021414914860517886" />
+    <origin rpy="0 0 0" xyz="0.0047816327191153507 -0.0010333028093315391 0.021276926078638209" />
   </joint>
   <link name="right_little_fingertip_9_link">
     <visual name="right_little_fingertip_9_link_marker">
@@ -6725,7 +6725,7 @@
   <joint name="right_little_fingertip_9_joint" type="fixed">
     <parent link="right_little_DIP_link" />
     <child link="right_little_fingertip_9_link" />
-    <origin rpy="0 0 0" xyz="0.0042871042052854257 0.0040073877883745265 0.02163940678559606" />
+    <origin rpy="0 0 0" xyz="0.0031243420369393626 0.0035604402408748528 0.02093255019089274" />
   </joint>
   <link name="right_little_fingertip_10_link">
     <visual name="right_little_fingertip_10_link_marker">
@@ -6739,7 +6739,7 @@
   <joint name="right_little_fingertip_10_joint" type="fixed">
     <parent link="right_little_DIP_link" />
     <child link="right_little_fingertip_10_link" />
-    <origin rpy="0 0 0" xyz="-0.0027261273842047037 0.0065345920476265265 0.022046484014527828" />
+    <origin rpy="0 0 0" xyz="-0.002616338512333294 0.0048174497441486053 0.021511233839535904" />
   </joint>
   <link name="right_little_fingertip_11_link">
     <visual name="right_little_fingertip_11_link_marker">
@@ -6753,7 +6753,7 @@
   <joint name="right_little_fingertip_11_joint" type="fixed">
     <parent link="right_little_DIP_link" />
     <child link="right_little_fingertip_11_link" />
-    <origin rpy="0 0 0" xyz="0.0068105431781097757 -0.0060875742763360427 0.015083471443477742" />
+    <origin rpy="0 0 0" xyz="0.0047830835786056985 -0.0057843650059543061 0.014808735929706496" />
   </joint>
   <link name="right_little_fingertip_12_link">
     <visual name="right_little_fingertip_12_link_marker">
@@ -6767,7 +6767,7 @@
   <joint name="right_little_fingertip_12_joint" type="fixed">
     <parent link="right_little_DIP_link" />
     <child link="right_little_fingertip_12_link" />
-    <origin rpy="0 0 0" xyz="0.006630785084517074 -0.00063618772606557905 0.016648978754676386" />
+    <origin rpy="0 0 0" xyz="0.006018799111591356 -0.00066720834068174223 0.016475742832691376" />
   </joint>
   <link name="right_little_fingertip_13_link">
     <visual name="right_little_fingertip_13_link_marker">
@@ -6781,7 +6781,7 @@
   <joint name="right_little_fingertip_13_joint" type="fixed">
     <parent link="right_little_DIP_link" />
     <child link="right_little_fingertip_13_link" />
-    <origin rpy="0 0 0" xyz="0.0061776570794417765 0.0049377739399089002 0.01576108001447446" />
+    <origin rpy="0 0 0" xyz="0.0041962503511222557 0.0044407195220446324 0.015437192788252535" />
   </joint>
   <link name="right_little_fingertip_14_link">
     <visual name="right_little_fingertip_14_link_marker">
@@ -6795,7 +6795,7 @@
   <joint name="right_little_fingertip_14_joint" type="fixed">
     <parent link="right_little_DIP_link" />
     <child link="right_little_fingertip_14_link" />
-    <origin rpy="0 0 0" xyz="-0.00095879080654458649 0.0075615271158719008 0.016844803233374783" />
+    <origin rpy="0 0 0" xyz="-0.0008829700422837896 0.0056470820675271968 0.01664215163487795" />
   </joint>
   <link name="right_little_fingertip_15_link">
     <visual name="right_little_fingertip_15_link_marker">
@@ -6809,7 +6809,7 @@
   <joint name="right_little_fingertip_15_joint" type="fixed">
     <parent link="right_little_DIP_link" />
     <child link="right_little_fingertip_15_link" />
-    <origin rpy="0 0 0" xyz="0.0065438512088918906 -0.0057244808618242063 0.010288191832787147" />
+    <origin rpy="0 0 0" xyz="0.00479349975662486 -0.0058670373871123338 0.011609820991679898" />
   </joint>
   <link name="right_little_fingertip_16_link">
     <visual name="right_little_fingertip_16_link_marker">
@@ -6823,7 +6823,7 @@
   <joint name="right_little_fingertip_16_joint" type="fixed">
     <parent link="right_little_DIP_link" />
     <child link="right_little_fingertip_16_link" />
-    <origin rpy="0 0 0" xyz="0.0071598033726452482 -0.00041903055299773867 0.013435534694785006" />
+    <origin rpy="0 0 0" xyz="0.0060132440422587452 -0.00047121744196033932 0.013281755245240695" />
   </joint>
   <link name="right_little_fingertip_17_link">
     <visual name="right_little_fingertip_17_link_marker">
@@ -6837,7 +6837,7 @@
   <joint name="right_little_fingertip_17_joint" type="fixed">
     <parent link="right_little_DIP_link" />
     <child link="right_little_fingertip_17_link" />
-    <origin rpy="0 0 0" xyz="0.0059122689924371455 0.0050864881150522942 0.010925711424635165" />
+    <origin rpy="0 0 0" xyz="0.0041747663118696472 0.004913882091571134 0.012272440725468764" />
   </joint>
   <link name="right_little_fingertip_18_link">
     <visual name="right_little_fingertip_18_link_marker">
@@ -6851,7 +6851,7 @@
   <joint name="right_little_fingertip_18_joint" type="fixed">
     <parent link="right_little_DIP_link" />
     <child link="right_little_fingertip_18_link" />
-    <origin rpy="0 0 0" xyz="-0.0010231499527272618 0.0078867680696378464 0.013628544560766342" />
+    <origin rpy="0 0 0" xyz="-0.00090445408153569991 0.0061202446370537886 0.013477399572094317" />
   </joint>
   <link name="right_little_fingertip_19_link">
     <visual name="right_little_fingertip_19_link_marker">
@@ -6865,7 +6865,7 @@
   <joint name="right_little_fingertip_19_joint" type="fixed">
     <parent link="right_little_DIP_link" />
     <child link="right_little_fingertip_19_link" />
-    <origin rpy="0 0 0" xyz="-0.0018116411611804207 -0.0094528134555376259 0.021037302394661228" />
+    <origin rpy="0 0 0" xyz="-0.0018994529431857346 -0.0076736894724147783 0.02074350012642015" />
   </joint>
   <link name="right_little_fingertip_20_link">
     <visual name="right_little_fingertip_20_link_marker">
@@ -6879,7 +6879,7 @@
   <joint name="right_little_fingertip_20_joint" type="fixed">
     <parent link="right_little_DIP_link" />
     <child link="right_little_fingertip_20_link" />
-    <origin rpy="0 0 0" xyz="2.4832551953978856e-05 -0.0096236923770967597 0.015768613708696394" />
+    <origin rpy="0 0 0" xyz="-0.00011697325015514338 -0.0076997796656504275 0.015821823277345742" />
   </joint>
   <link name="right_little_fingertip_21_link">
     <visual name="right_little_fingertip_21_link_marker">
@@ -6893,7 +6893,7 @@
   <joint name="right_little_fingertip_21_joint" type="fixed">
     <parent link="right_little_DIP_link" />
     <child link="right_little_fingertip_21_link" />
-    <origin rpy="0 0 0" xyz="-5.9192571583766007e-05 -0.009563128349149283 0.012542999091152446" />
+    <origin rpy="0 0 0" xyz="-0.00010655707213772653 -0.0077824520468160463 0.012622908339367911" />
   </joint>
   <link name="right_little_fingerpad_41_link">
     <visual name="right_little_fingerpad_41_link_marker">
