@@ -135,4 +135,4 @@ The public asset set is still evolving. Planned or ongoing work includes:
 
 ## License
 
-License information will be provided with the public release. Please review the accompanying license before redistributing or modifying these assets.
+This repository is licensed under the [Apache License 2.0](LICENSE), unless otherwise noted in individual files (for example, `convert_urdf_new.py` retains its original BSD-3-Clause license header from Isaac Lab).
