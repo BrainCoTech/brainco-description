@@ -15,6 +15,12 @@ __pycache__/
 # Customers generate simulation formats locally from the published URDFs.
 /*_system/mjcf/
 /*_system/usd/
+/*_system/*/mjcf/
+/*_system/*/usd/
+
+# Local device data
+/revo3_system/revo3_13dof/parameters/
+/revo3_system/revo3_13dof/**/*.npz
 
 # Internal or non-public model sets
 flexiv_system/

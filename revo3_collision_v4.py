@@ -7,11 +7,13 @@ Other robot colliders keep their existing settings.
 
 import math
 import re
+import xml.etree.ElementTree as ET
 
 
 _HAND_NAME = re.compile(r"^(left|right)_(?:hand|palm|thumb|index|middle|ring|little)_")
 _PALM_NAME = re.compile(r"^(left|right)_palm_backtrim_v2$")
 _THUMB_NAME = re.compile(r"^cmr_v4_(\d{2})$")
+_EXPLICIT_HULL_NAME = re.compile(r".*_hull_\d{3}$")
 _PALM_ATTRIBUTES = {
     "shrinkWrap": True,
     "minThickness": 0.0001,
@@ -20,6 +22,26 @@ _PALM_ATTRIBUTES = {
     "maxConvexHulls": 32,
     "hullVertexLimit": 128,
 }
+
+
+def explicit_hull_count(urdf_path):
+    """Count URDF collision geoms backed by explicit pre-decomposed *_hull_NNN meshes."""
+    count = 0
+    for col in ET.parse(urdf_path).findall(".//collision"):
+        name = col.get("name") or ""
+        mesh = col.find("geometry/mesh")
+        stem = ""
+        if mesh is not None and mesh.get("filename"):
+            stem = mesh.get("filename").rsplit("/", 1)[-1].rsplit(".", 1)[0]
+        if _EXPLICIT_HULL_NAME.fullmatch(name) or _EXPLICIT_HULL_NAME.fullmatch(stem):
+            count += 1
+    return count
+
+
+def all_explicit_hulls(urdf_path):
+    """Return True when a URDF has >=1 collisions and every one is an explicit *_hull_NNN mesh."""
+    total = len(ET.parse(urdf_path).findall(".//collision"))
+    return total > 0 and explicit_hull_count(urdf_path) == total
 
 
 def _collect(stage, robot_prim_path):
@@ -93,29 +115,70 @@ def _make_editable(stage, paths):
             prim.SetInstanceable(False)
 
 
-def _summary(hands):
-    return {
+def _collect_explicit_hulls(stage, robot_prim_path, expected_count=None):
+    from pxr import Usd, UsdGeom, UsdPhysics
+
+    root = stage.GetPrimAtPath(robot_prim_path) if robot_prim_path else stage.GetPseudoRoot()
+    if not root:
+        raise ValueError(f"Robot prim does not exist: {robot_prim_path}")
+    prims = list(Usd.PrimRange(root, Usd.TraverseInstanceProxies()))
+    hulls = []
+    for prim in prims:
+        if not prim.IsA(UsdGeom.Mesh):
+            continue
+        parts = str(prim.GetPath()).split("/")
+        if any(_EXPLICIT_HULL_NAME.fullmatch(p) for p in parts) and (
+            "collisions" in parts or prim.HasAPI(UsdPhysics.CollisionAPI)
+        ):
+            hulls.append(prim.GetPath())
+    if expected_count is not None and len(hulls) != expected_count:
+        raise RuntimeError(
+            f"Explicit convex hull count mismatch during USD import: {len(hulls)} != {expected_count}"
+        )
+    articulations = {
+        prim.GetPath()
+        for prim in prims
+        if prim.HasAPI(UsdPhysics.ArticulationRootAPI)
+    } if hulls else set()
+    return hulls, articulations
+
+
+def _summary(hands, explicit_hulls=()):
+    summary = {
         "hand_count": len(hands),
         "palm_colliders_configured": sum(len(h["palms"]) for h in hands.values()),
         "thumb_hulls_configured": sum(len(h["thumbs"]) for h in hands.values()),
         "contact_colliders_configured": sum(len(h["colliders"]) for h in hands.values()),
     }
+    if explicit_hulls:
+        summary["explicit_convex_hulls_configured"] = len(explicit_hulls)
+    return summary
 
 
-def apply_collision_settings(stage, robot_prim_path=None):
+def apply_collision_settings(stage, robot_prim_path=None, expected_explicit_hulls=None):
     """Apply v4 settings in the current edit target; return configured counts.
 
-    An incomplete v4 hand raises before authoring changes. Stages without v4
-    hands are unchanged. Save/export the stage after calling this function.
+    Handles both 21-DoF backtrim_v4 hands (palm decomposition + 32 thumb hulls)
+    and explicit pre-decomposed convex hull hands (*_hull_NNN, e.g. Revo3 13-DoF).
+    Stages without matching Revo3 colliders are unchanged.
     """
     hands, articulations = _collect(stage, robot_prim_path)
-    if not hands:
-        return _summary(hands)
+    explicit_hulls, explicit_articulations = _collect_explicit_hulls(
+        stage, robot_prim_path, expected_count=expected_explicit_hulls
+    )
+    if not hands and not explicit_hulls:
+        return _summary(hands, explicit_hulls)
 
-    from pxr import PhysxSchema, UsdPhysics
+    from pxr import PhysxSchema, Sdf, UsdPhysics
 
-    _make_editable(stage, list(articulations) + [p for h in hands.values() for p in h["colliders"]])
-    for path in articulations:
+    all_articulations = articulations | explicit_articulations
+    editable_paths = (
+        list(all_articulations)
+        + [p for h in hands.values() for p in h["colliders"]]
+        + list(explicit_hulls)
+    )
+    _make_editable(stage, editable_paths)
+    for path in all_articulations:
         PhysxSchema.PhysxArticulationAPI.Apply(stage.GetPrimAtPath(path)).CreateEnabledSelfCollisionsAttr(True)
     for hand in hands.values():
         for path in hand["colliders"]:
@@ -134,12 +197,26 @@ def apply_collision_settings(stage, robot_prim_path=None):
             fit.CreateVoxelResolutionAttr(8000000)
             fit.CreateMaxConvexHullsAttr(32)
             fit.CreateHullVertexLimitAttr(128)
-    return verify_collision_settings(stage, robot_prim_path)
+    for path in explicit_hulls:
+        prim = stage.GetPrimAtPath(path)
+        UsdPhysics.CollisionAPI.Apply(prim).CreateCollisionEnabledAttr(True)
+        UsdPhysics.MeshCollisionAPI.Apply(prim).CreateApproximationAttr("convexHull")
+        PhysxSchema.PhysxConvexHullCollisionAPI.Apply(prim).CreateHullVertexLimitAttr(255)
+        contact = PhysxSchema.PhysxCollisionAPI.Apply(prim)
+        contact.CreateContactOffsetAttr(0.0001)
+        contact.CreateRestOffsetAttr(0.0)
+        prim.CreateAttribute("newton:maxHullVertices", Sdf.ValueTypeNames.Int, custom=True).Set(-1)
+    return verify_collision_settings(
+        stage, robot_prim_path, expected_explicit_hulls=expected_explicit_hulls
+    )
 
 
-def verify_collision_settings(stage, robot_prim_path=None):
+def verify_collision_settings(stage, robot_prim_path=None, expected_explicit_hulls=None):
     """Check settings, including after reopening an exported USD; raise on mismatch."""
     hands, articulations = _collect(stage, robot_prim_path)
+    explicit_hulls, explicit_articulations = _collect_explicit_hulls(
+        stage, robot_prim_path, expected_count=expected_explicit_hulls
+    )
 
     def check(path, name, expected):
         actual = stage.GetPrimAtPath(path).GetAttribute(name).Get()
@@ -151,7 +228,7 @@ def verify_collision_settings(stage, robot_prim_path=None):
         if not matches:
             raise RuntimeError(f"{path}: {name} = {actual!r}; expected {expected!r}")
 
-    for path in articulations:
+    for path in articulations | explicit_articulations:
         check(path, "physxArticulation:enabledSelfCollisions", True)
     for hand in hands.values():
         for path in hand["colliders"]:
@@ -163,4 +240,11 @@ def verify_collision_settings(stage, robot_prim_path=None):
             check(path, "physics:approximation", "convexDecomposition")
             for name, expected in _PALM_ATTRIBUTES.items():
                 check(path, f"physxConvexDecompositionCollision:{name}", expected)
-    return _summary(hands)
+    for path in explicit_hulls:
+        check(path, "physics:collisionEnabled", True)
+        check(path, "physics:approximation", "convexHull")
+        check(path, "physxConvexHullCollision:hullVertexLimit", 255)
+        check(path, "physxCollision:contactOffset", 0.0001)
+        check(path, "physxCollision:restOffset", 0.0)
+        check(path, "newton:maxHullVertices", -1)
+    return _summary(hands, explicit_hulls)

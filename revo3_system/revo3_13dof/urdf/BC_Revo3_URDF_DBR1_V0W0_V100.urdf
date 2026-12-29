@@ -1,0 +1,1462 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="BC_Revo3_URDF_DBR1_V0W0_V100">
+  <link name="world" />
+  <joint name="right_hand_base_joint" type="fixed">
+    <parent link="world" />
+    <child link="right_hand_base_link" />
+    <origin rpy="0 0 0" xyz="0 0 0" />
+  </joint>
+  <material name="right_revo3_aluminum">
+    <color rgba="0.72 0.74 0.78 1.0" />
+  </material>
+  <material name="right_revo3_polished_aluminum">
+    <color rgba="0.82 0.84 0.88 1.0" />
+  </material>
+  <material name="right_revo3_white_pc">
+    <color rgba="0.93 0.94 0.96 1.0" />
+  </material>
+  <material name="right_revo3_silicone_2162u">
+    <color rgba="0.32 0.33 0.37 1.0" />
+  </material>
+  <material name="right_revo3_led_cyan">
+    <color rgba="0.06 0.78 0.98 1.0" />
+  </material>
+  <link name="right_hand_base_link">
+    <inertial>
+      <origin xyz="0.000293829520227358 0.00107921285055823 0.00691906198839384" rpy="0 0 0" />
+      <mass value="0.0673065401251842" />
+      <inertia ixx="1.39811446353064E-05" ixy="-4.00284037819353E-10" ixz="-6.57066356643281E-09" iyy="8.77485091396934E-06" iyz="2.65849103592566E-11" izz="2.06357752739923E-05" />
+    </inertial>
+    <visual name="right_hand_base_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/right/right_base_link.STL" />
+      </geometry>
+      <material name="right_revo3_white_pc" />
+    </visual>
+    <collision name="right_hand_base_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_base_link/right_base_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_hand_base_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_base_link/right_base_link_hull_001.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_thumb_CMC_link">
+    <inertial>
+      <origin xyz="8.03882616253696E-07 -0.000135013018574381 0.000481550560071119" rpy="0 0 0" />
+      <mass value="0.0246877052552651" />
+      <inertia ixx="1.96415753785897E-06" ixy="-1.57141431665664E-09" ixz="-2.0868145177268E-09" iyy="1.19900940183418E-06" iyz="2.15145130427187E-08" izz="1.05640014716385E-06" />
+    </inertial>
+    <visual name="right_thumb_CMC_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/right/right_thumb_CMC_link.STL" />
+      </geometry>
+      <material name="right_revo3_aluminum" />
+    </visual>
+    <collision name="right_thumb_CMC_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_CMC_link/right_thumb_CMC_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_thumb_CMC_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_CMC_link/right_thumb_CMC_link_hull_001.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_thumb_CMC_link_hull_002">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_CMC_link/right_thumb_CMC_link_hull_002.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_thumb_CMC_link_hull_003">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_CMC_link/right_thumb_CMC_link_hull_003.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_thumb_CMC_link_hull_004">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_CMC_link/right_thumb_CMC_link_hull_004.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_thumb_CMC_link_hull_005">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_CMC_link/right_thumb_CMC_link_hull_005.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_thumb_CMC_link_hull_006">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_CMC_link/right_thumb_CMC_link_hull_006.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_thumb_CMC_link_hull_007">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_CMC_link/right_thumb_CMC_link_hull_007.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_thumb_CMC_joint" type="revolute">
+    <origin xyz="0.00348166966980059 0.0205988920563921 0.0458943437391083" rpy="0 0 0" />
+    <parent link="right_hand_base_link" />
+    <child link="right_thumb_CMC_link" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0.000000" upper="1.919862" effort="1.4" velocity="11.52" />
+    <dynamics damping="0.015" friction="0.008" />
+  </joint>
+  <link name="right_thumb_CMR_link">
+    <inertial>
+      <origin xyz="-0.00167574801005805 0.00521361744812138 0.000646614116460692" rpy="0 0 0" />
+      <mass value="0.0186720950383261" />
+      <inertia ixx="1.37002477474398E-06" ixy="3.66639822259039E-08" ixz="2.46141800303738E-08" iyy="1.4748656575836E-06" iyz="-8.5495433503802E-08" izz="8.54661986266805E-07" />
+    </inertial>
+    <visual name="right_thumb_CMR_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/right/right_thumb_CMR_link.STL" />
+      </geometry>
+      <material name="right_revo3_polished_aluminum" />
+    </visual>
+    <collision name="right_thumb_CMR_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_CMR_link/right_thumb_CMR_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_thumb_CMR_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_CMR_link/right_thumb_CMR_link_hull_001.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_thumb_CMR_link_hull_002">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_CMR_link/right_thumb_CMR_link_hull_002.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_thumb_CMR_link_hull_003">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_CMR_link/right_thumb_CMR_link_hull_003.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_thumb_CMR_link_hull_004">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_CMR_link/right_thumb_CMR_link_hull_004.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_thumb_CMR_link_hull_005">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_CMR_link/right_thumb_CMR_link_hull_005.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_thumb_CMR_joint" type="revolute">
+    <origin xyz="0 0.0103 0" rpy="0 0 0" />
+    <parent link="right_thumb_CMC_link" />
+    <child link="right_thumb_CMR_link" />
+    <axis xyz="0.00800226344869338 -0.999967981377253 0" />
+    <limit lower="0.000000" upper="1.850049" effort="0.7" velocity="11.52" />
+    <dynamics damping="0.015" friction="0.008" />
+  </joint>
+  <link name="right_thumb_MCP_link">
+    <inertial>
+      <origin xyz="-0.00298324152401533 0.0228706917498954 -0.000279781719201497" rpy="0 0 0" />
+      <mass value="0.0481869765908143" />
+      <inertia ixx="1.09148696284482E-05" ixy="7.57083591315591E-07" ixz="-3.89405712361972E-08" iyy="4.16679499359088E-06" iyz="7.06190671907873E-08" izz="1.13273812233982E-05" />
+    </inertial>
+    <visual name="right_thumb_MCP_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/right/right_thumb_MCP_link.STL" />
+      </geometry>
+      <material name="right_revo3_aluminum" />
+    </visual>
+    <collision name="right_thumb_MCP_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_MCP_link/right_thumb_MCP_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_thumb_MCP_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_MCP_link/right_thumb_MCP_link_hull_001.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_thumb_MCP_link_hull_002">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_MCP_link/right_thumb_MCP_link_hull_002.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_thumb_MCP_link_hull_003">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_MCP_link/right_thumb_MCP_link_hull_003.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_thumb_MCP_joint" type="revolute">
+    <origin xyz="-1.06136054134859E-05 0.0111999999993891 0" rpy="0 0 0" />
+    <parent link="right_thumb_CMR_link" />
+    <child link="right_thumb_MCP_link" />
+    <axis xyz="0.0934585792448338 0 -0.995623168656464" />
+    <limit lower="0.000000" upper="1.413717" effort="0.7" velocity="11.52" />
+    <dynamics damping="0.015" friction="0.008" />
+  </joint>
+  <link name="right_thumb_DIP_link">
+    <inertial>
+      <origin xyz="0.00288584268187809 0.0165248818495271 0.000391323591621584" rpy="0 0 0" />
+      <mass value="0.0470899672089154" />
+      <inertia ixx="9.51400829652532E-06" ixy="-1.5403457695566E-06" ixz="-3.52939811941028E-08" iyy="2.68847902638494E-06" iyz="-1.52556839198516E-07" izz="9.85528302617755E-06" />
+    </inertial>
+    <visual name="right_thumb_DIP_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/right/right_thumb_DIP_link.STL" />
+      </geometry>
+      <material name="right_revo3_aluminum" />
+    </visual>
+    <collision name="right_thumb_DIP_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_DIP_link/right_thumb_DIP_link_hull_000.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_thumb_DIP_joint" type="revolute">
+    <origin xyz="-0.00231779803992964 0.0514877151787532 -0.000317969263921525" rpy="0 0 0" />
+    <parent link="right_thumb_MCP_link" />
+    <child link="right_thumb_DIP_link" />
+    <axis xyz="0.0934585792448294 0 -0.995623168656413" />
+    <limit lower="0.000000" upper="1.623156" effort="0.7" velocity="11.52" />
+    <dynamics damping="0.015" friction="0.008" />
+  </joint>
+  <link name="right_thumb_DIP_rubber_link">
+    <inertial>
+      <origin xyz="0.0102475433997443 0.0263603386102299 0.00112224438480417" rpy="0 0 0" />
+      <mass value="0.0012849699803878" />
+      <inertia ixx="1.95806226134909E-07" ixy="-2.31854732276897E-08" ixz="3.17278943185863E-09" iyy="9.61281976139397E-08" iyz="-2.31684288749209E-09" izz="1.61157535972071E-07" />
+    </inertial>
+    <visual name="right_thumb_DIP_rubber_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/right/right_thumb_DIP_rubber_link.STL" />
+      </geometry>
+      <material name="right_revo3_silicone_2162u" />
+    </visual>
+    <collision name="right_thumb_DIP_rubber_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_DIP_rubber_link/right_thumb_DIP_rubber_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_thumb_DIP_rubber_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_DIP_rubber_link/right_thumb_DIP_rubber_link_hull_001.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_thumb_DIP_rubber_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="right_thumb_DIP_link" />
+    <child link="right_thumb_DIP_rubber_link" />
+  </joint>
+  <link name="right_thumb_MCP_rubber_link">
+    <inertial>
+      <origin xyz="0.000290368263762269 0.0293329059287304 2.53138355649496E-05" rpy="0 0 0" />
+      <mass value="0.0018377411426925" />
+      <inertia ixx="4.33344211477996E-07" ixy="3.62215061143099E-08" ixz="8.41891925304537E-09" iyy="3.10147955457269E-07" iyz="3.43834327333747E-09" izz="3.44738864278118E-07" />
+    </inertial>
+    <visual name="right_thumb_MCP_rubber_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/right/right_thumb_MCP_rubber_link.STL" />
+      </geometry>
+      <material name="right_revo3_silicone_2162u" />
+    </visual>
+    <collision name="right_thumb_MCP_rubber_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_MCP_rubber_link/right_thumb_MCP_rubber_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_thumb_MCP_rubber_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_thumb_MCP_rubber_link/right_thumb_MCP_rubber_link_hull_001.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_thumb_MCP_rubber_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="right_thumb_MCP_link" />
+    <child link="right_thumb_MCP_rubber_link" />
+  </joint>
+  <link name="right_index_MPR_link">
+    <inertial>
+      <origin xyz="-0.0128325084859165 -0.000169534986932507 0.00414185133532297" rpy="0 0 0" />
+      <mass value="0.00780801786235147" />
+      <inertia ixx="4.96013740313157E-07" ixy="1.78716564372629E-09" ixz="6.57954450685493E-08" iyy="6.06915369155391E-07" iyz="1.53111832532387E-08" izz="5.47971768718228E-07" />
+    </inertial>
+    <visual name="right_index_MPR_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/shared/finger_MPR_link.STL" />
+      </geometry>
+      <material name="right_revo3_aluminum" />
+    </visual>
+    <collision name="right_index_MPR_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MPR_link/finger_MPR_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_index_MPR_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MPR_link/finger_MPR_link_hull_001.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_index_MPR_link_hull_002">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MPR_link/finger_MPR_link_hull_002.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_index_MPR_link_hull_003">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MPR_link/finger_MPR_link_hull_003.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_index_MPR_joint" type="revolute">
+    <origin xyz="0.00520878542923603 0.037211050712468 0.0916069471682481" rpy="0 0 0" />
+    <parent link="right_hand_base_link" />
+    <child link="right_index_MPR_link" />
+    <axis xyz="-0.999999826210741 -0.00058955787410565 0" />
+    <limit lower="-0.261799" upper="0.523599" effort="0.7" velocity="11.52" />
+    <dynamics damping="0.015" friction="0.008" />
+  </joint>
+  <link name="right_index_MCP_link">
+    <inertial>
+      <origin xyz="-0.000701456636638825 -7.27695307100595E-05 0.0147631618339417" rpy="0 0 0" />
+      <mass value="0.0373487771180563" />
+      <inertia ixx="5.58735994067646E-06" ixy="-8.17724406017224E-10" ixz="1.52305110683149E-07" iyy="5.75791666611941E-06" iyz="7.06788699656283E-08" izz="2.2142087326233E-06" />
+    </inertial>
+    <visual name="right_index_MCP_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/shared/finger_MCP_link.STL" />
+      </geometry>
+      <material name="right_revo3_aluminum" />
+    </visual>
+    <collision name="right_index_MCP_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_index_MCP_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_001.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_index_MCP_link_hull_002">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_002.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_index_MCP_link_hull_003">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_003.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_index_MCP_link_hull_004">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_004.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_index_MCP_joint" type="revolute">
+    <origin xyz="-0.0113310206371046 0 0.0158284298467707" rpy="0 0 0" />
+    <parent link="right_index_MPR_link" />
+    <child link="right_index_MCP_link" />
+    <axis xyz="-1.2899796487881E-05 0.999999999916798 0" />
+    <limit lower="0.000000" upper="1.588250" effort="0.7" velocity="11.52" />
+    <dynamics damping="0.015" friction="0.008" />
+  </joint>
+  <link name="right_index_DIP_link">
+    <inertial>
+      <origin xyz="0.0021314532301454 3.42117782303752E-06 0.016467090946891" rpy="0 0 0" />
+      <mass value="0.0319368139728617" />
+      <inertia ixx="6.20460014852749E-06" ixy="2.18664648719905E-13" ixz="-7.98054595769126E-07" iyy="6.40922997152499E-06" iyz="-8.19880333541076E-11" izz="1.58620332985711E-06" />
+    </inertial>
+    <visual name="right_index_DIP_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/shared/finger_DIP_link.STL" />
+      </geometry>
+      <material name="right_revo3_aluminum" />
+    </visual>
+    <collision name="right_index_DIP_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_DIP_link/finger_DIP_link_hull_000.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_index_DIP_joint" type="revolute">
+    <origin xyz="-0.00104903980837821 0 0.0404576674427937" rpy="0 0 0" />
+    <parent link="right_index_MCP_link" />
+    <child link="right_index_DIP_link" />
+    <axis xyz="-1.28997964880682E-05 0.999999999916798 0" />
+    <limit lower="0.000000" upper="1.640609" effort="0.7" velocity="11.52" />
+    <dynamics damping="0.015" friction="0.008" />
+  </joint>
+  <link name="right_index_DIP_rubber_link">
+    <inertial>
+      <origin xyz="0.00791876884188652 6.65123068849249E-06 0.0239552311142514" rpy="0 0 0" />
+      <mass value="0.00121575230692307" />
+      <inertia ixx="1.84993711427066E-07" ixy="-1.9326804009672E-13" ixz="-9.72460366945357E-09" iyy="1.48219071818312E-07" iyz="1.59119102238622E-11" izz="8.69254131501068E-08" />
+    </inertial>
+    <visual name="right_index_DIP_rubber_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/shared/finger_DIP_rubber_link.STL" />
+      </geometry>
+      <material name="right_revo3_silicone_2162u" />
+    </visual>
+    <collision name="right_index_DIP_rubber_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_DIP_rubber_link/finger_DIP_rubber_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_index_DIP_rubber_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_DIP_rubber_link/finger_DIP_rubber_link_hull_001.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_index_DIP_rubber_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="right_index_DIP_link" />
+    <child link="right_index_DIP_rubber_link" />
+  </joint>
+  <link name="right_index_MCP_rubber_link">
+    <inertial>
+      <origin xyz="0.00399413486788561 2.4301402735627E-05 0.0211653636480441" rpy="0 0 0" />
+      <mass value="0.000585853549372876" />
+      <inertia ixx="5.79089220041844E-08" ixy="2.89142811731422E-11" ixz="1.59394931141694E-09" iyy="3.1009821261698E-08" iyz="-1.12409650510039E-11" izz="6.21260698846997E-08" />
+    </inertial>
+    <visual name="right_index_MCP_rubber_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/shared/finger_MCP_rubber_link.STL" />
+      </geometry>
+      <material name="right_revo3_silicone_2162u" />
+    </visual>
+    <collision name="right_index_MCP_rubber_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_rubber_link/finger_MCP_rubber_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_index_MCP_rubber_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_rubber_link/finger_MCP_rubber_link_hull_001.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_index_MCP_rubber_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="right_index_MCP_link" />
+    <child link="right_index_MCP_rubber_link" />
+  </joint>
+  <link name="right_middle_MPR_link">
+    <inertial>
+      <origin xyz="-0.0128325084765264 -0.000169535009538091 0.00414185135897049" rpy="0 0 0" />
+      <mass value="0.00780801787941285" />
+      <inertia ixx="4.96013744072596E-07" ixy="1.78716650951027E-09" ixz="6.57954443049583E-08" iyy="6.06915371432849E-07" iyz="1.53111853341077E-08" izz="5.47971770800364E-07" />
+    </inertial>
+    <visual name="right_middle_MPR_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/shared/finger_MPR_link.STL" />
+      </geometry>
+      <material name="right_revo3_aluminum" />
+    </visual>
+    <collision name="right_middle_MPR_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MPR_link/finger_MPR_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_middle_MPR_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MPR_link/finger_MPR_link_hull_001.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_middle_MPR_link_hull_002">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MPR_link/finger_MPR_link_hull_002.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_middle_MPR_link_hull_003">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MPR_link/finger_MPR_link_hull_003.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_middle_MPR_joint" type="fixed">
+    <origin xyz="0.00520878542923651 0.0133010507124678 0.0970169471682469" rpy="0 0 0" />
+    <parent link="right_hand_base_link" />
+    <child link="right_middle_MPR_link" />
+  </joint>
+  <link name="right_middle_MCP_link">
+    <inertial>
+      <origin xyz="-0.000701456556476118 -7.27692374163924E-05 0.0147631603029573" rpy="0 0 0" />
+      <mass value="0.0373487737832156" />
+      <inertia ixx="5.58735922358795E-06" ixy="-8.17668760197839E-10" ixz="1.52304904084601E-07" iyy="5.75791610562294E-06" iyz="7.06787697664272E-08" izz="2.2142085539471E-06" />
+    </inertial>
+    <visual name="right_middle_MCP_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/shared/finger_MCP_link.STL" />
+      </geometry>
+      <material name="right_revo3_aluminum" />
+    </visual>
+    <collision name="right_middle_MCP_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_middle_MCP_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_001.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_middle_MCP_link_hull_002">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_002.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_middle_MCP_link_hull_003">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_003.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_middle_MCP_link_hull_004">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_004.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_middle_MCP_joint" type="revolute">
+    <origin xyz="-0.0113310206371046 0 0.0158284298467707" rpy="0 0 0" />
+    <parent link="right_middle_MPR_link" />
+    <child link="right_middle_MCP_link" />
+    <axis xyz="-1.2899796487881E-05 0.999999999916798 0" />
+    <limit lower="0.000000" upper="1.588250" effort="0.7" velocity="11.52" />
+    <dynamics damping="0.015" friction="0.008" />
+  </joint>
+  <link name="right_middle_DIP_link">
+    <inertial>
+      <origin xyz="0.00213145326699063 3.42109371376242E-06 0.0164670910486966" rpy="0 0 0" />
+      <mass value="0.0319368135181417" />
+      <inertia ixx="6.20460010539275E-06" ixy="2.11944278424391E-13" ixz="-7.98054586397045E-07" iyy="6.40922993860549E-06" iyz="-8.20089975405922E-11" izz="1.58620330606485E-06" />
+    </inertial>
+    <visual name="right_middle_DIP_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/shared/finger_DIP_link.STL" />
+      </geometry>
+      <material name="right_revo3_aluminum" />
+    </visual>
+    <collision name="right_middle_DIP_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_DIP_link/finger_DIP_link_hull_000.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_middle_DIP_joint" type="revolute">
+    <origin xyz="-0.00104903980837821 0 0.0404576674427937" rpy="0 0 0" />
+    <parent link="right_middle_MCP_link" />
+    <child link="right_middle_DIP_link" />
+    <axis xyz="-1.28997964880682E-05 0.999999999916798 0" />
+    <limit lower="0.000000" upper="1.640609" effort="0.7" velocity="11.52" />
+    <dynamics damping="0.015" friction="0.008" />
+  </joint>
+  <link name="right_middle_DIP_rubber_link">
+    <inertial>
+      <origin xyz="0.00791876884183194 6.65123099358178E-06 0.0239552311130366" rpy="0 0 0" />
+      <mass value="0.0012157523068089" />
+      <inertia ixx="1.84993711405335E-07" ixy="-1.93268318930247E-13" ixz="-9.72460366833509E-09" iyy="1.48219071797714E-07" iyz="1.59119051003643E-11" izz="8.6925413148678E-08" />
+    </inertial>
+    <visual name="right_middle_DIP_rubber_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/shared/finger_DIP_rubber_link.STL" />
+      </geometry>
+      <material name="right_revo3_silicone_2162u" />
+    </visual>
+    <collision name="right_middle_DIP_rubber_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_DIP_rubber_link/finger_DIP_rubber_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_middle_DIP_rubber_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_DIP_rubber_link/finger_DIP_rubber_link_hull_001.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_middle_DIP_rubber_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="right_middle_DIP_link" />
+    <child link="right_middle_DIP_rubber_link" />
+  </joint>
+  <link name="right_middle_MCP_rubber_link">
+    <inertial>
+      <origin xyz="0.00399413485409752 2.43013928157287E-05 0.0211653636544045" rpy="0 0 0" />
+      <mass value="0.000585853550732097" />
+      <inertia ixx="5.79089220938152E-08" ixy="2.89142380245557E-11" ixz="1.5939493381023E-09" iyy="3.10098213360484E-08" iyz="-1.12409590650643E-11" izz="6.21260700002916E-08" />
+    </inertial>
+    <visual name="right_middle_MCP_rubber_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/shared/finger_MCP_rubber_link.STL" />
+      </geometry>
+      <material name="right_revo3_silicone_2162u" />
+    </visual>
+    <collision name="right_middle_MCP_rubber_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_rubber_link/finger_MCP_rubber_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_middle_MCP_rubber_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_rubber_link/finger_MCP_rubber_link_hull_001.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_middle_MCP_rubber_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="right_middle_MCP_link" />
+    <child link="right_middle_MCP_rubber_link" />
+  </joint>
+  <link name="right_ring_MPR_link">
+    <inertial>
+      <origin xyz="-0.0128325084727553 -0.000169535017487676 0.00414185136407341" rpy="0 0 0" />
+      <mass value="0.00780801788520776" />
+      <inertia ixx="4.96013744935581E-07" ixy="1.78716689003307E-09" ixz="6.57954440739436E-08" iyy="6.06915371794485E-07" iyz="1.53111857551431E-08" izz="5.4797177155315E-07" />
+    </inertial>
+    <visual name="right_ring_MPR_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/shared/finger_MPR_link.STL" />
+      </geometry>
+      <material name="right_revo3_aluminum" />
+    </visual>
+    <collision name="right_ring_MPR_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MPR_link/finger_MPR_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_ring_MPR_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MPR_link/finger_MPR_link_hull_001.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_ring_MPR_link_hull_002">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MPR_link/finger_MPR_link_hull_002.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_ring_MPR_link_hull_003">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MPR_link/finger_MPR_link_hull_003.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_ring_MPR_joint" type="fixed">
+    <origin xyz="0.00520878542923654 -0.0107489492875321 0.0945269471682474" rpy="0 0 0" />
+    <parent link="right_hand_base_link" />
+    <child link="right_ring_MPR_link" />
+  </joint>
+  <link name="right_ring_MCP_link">
+    <inertial>
+      <origin xyz="-0.000701456457301098 -7.27700097957751E-05 0.014763162021025" rpy="0 0 0" />
+      <mass value="0.0373487748460377" />
+      <inertia ixx="5.58735935100603E-06" ixy="-8.1780028306881E-10" ixz="1.52305164104135E-07" iyy="5.75791618450849E-06" iyz="7.06788761762984E-08" izz="2.21420866140933E-06" />
+    </inertial>
+    <visual name="right_ring_MCP_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/shared/finger_MCP_link.STL" />
+      </geometry>
+      <material name="right_revo3_aluminum" />
+    </visual>
+    <collision name="right_ring_MCP_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_ring_MCP_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_001.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_ring_MCP_link_hull_002">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_002.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_ring_MCP_link_hull_003">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_003.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_ring_MCP_link_hull_004">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_004.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_ring_MCP_joint" type="revolute">
+    <origin xyz="-0.0113310206371046 0 0.0158284298467707" rpy="0 0 0" />
+    <parent link="right_ring_MPR_link" />
+    <child link="right_ring_MCP_link" />
+    <axis xyz="-1.2899796487881E-05 0.999999999916798 0" />
+    <limit lower="0.000000" upper="1.588250" effort="0.7" velocity="11.52" />
+    <dynamics damping="0.015" friction="0.008" />
+  </joint>
+  <link name="right_ring_DIP_link">
+    <inertial>
+      <origin xyz="0.00213145322415551 3.42115740487037E-06 0.0164670909678235" rpy="0 0 0" />
+      <mass value="0.0319368138820682" />
+      <inertia ixx="6.2046001380504E-06" ixy="2.20060227686355E-13" ixz="-7.98054597333867E-07" iyy="6.40922996590139E-06" iyz="-8.19932337313819E-11" izz="1.58620332481358E-06" />
+    </inertial>
+    <visual name="right_ring_DIP_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/shared/finger_DIP_link.STL" />
+      </geometry>
+      <material name="right_revo3_aluminum" />
+    </visual>
+    <collision name="right_ring_DIP_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_DIP_link/finger_DIP_link_hull_000.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_ring_DIP_joint" type="revolute">
+    <origin xyz="-0.00104903980837821 0 0.0404576674427937" rpy="0 0 0" />
+    <parent link="right_ring_MCP_link" />
+    <child link="right_ring_DIP_link" />
+    <axis xyz="-1.28997964880682E-05 0.999999999916798 0" />
+    <limit lower="0.000000" upper="1.640609" effort="0.7" velocity="11.52" />
+    <dynamics damping="0.015" friction="0.008" />
+  </joint>
+  <link name="right_ring_DIP_rubber_link">
+    <inertial>
+      <origin xyz="0.00791876884183369 6.65123100695997E-06 0.0239552311130151" rpy="0 0 0" />
+      <mass value="0.00121575230680654" />
+      <inertia ixx="1.84993711404948E-07" ixy="-1.93268325628311E-13" ixz="-9.72460366836259E-09" iyy="1.48219071797421E-07" iyz="1.59119048956265E-11" izz="8.69254131485891E-08" />
+    </inertial>
+    <visual name="right_ring_DIP_rubber_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/shared/finger_DIP_rubber_link.STL" />
+      </geometry>
+      <material name="right_revo3_silicone_2162u" />
+    </visual>
+    <collision name="right_ring_DIP_rubber_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_DIP_rubber_link/finger_DIP_rubber_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_ring_DIP_rubber_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_DIP_rubber_link/finger_DIP_rubber_link_hull_001.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_ring_DIP_rubber_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="right_ring_DIP_link" />
+    <child link="right_ring_DIP_rubber_link" />
+  </joint>
+  <link name="right_ring_MCP_rubber_link">
+    <inertial>
+      <origin xyz="0.00399413484604383 2.43013923643676E-05 0.0211653636528621" rpy="0 0 0" />
+      <mass value="0.000585853551542483" />
+      <inertia ixx="5.79089221429808E-08" ixy="2.89142454880641E-11" ixz="1.59394933161386E-09" iyy="3.10098213729956E-08" iyz="-1.12409762210564E-11" izz="6.21260700782454E-08" />
+    </inertial>
+    <visual name="right_ring_MCP_rubber_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/shared/finger_MCP_rubber_link.STL" />
+      </geometry>
+      <material name="right_revo3_silicone_2162u" />
+    </visual>
+    <collision name="right_ring_MCP_rubber_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_rubber_link/finger_MCP_rubber_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_ring_MCP_rubber_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_rubber_link/finger_MCP_rubber_link_hull_001.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_ring_MCP_rubber_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="right_ring_MCP_link" />
+    <child link="right_ring_MCP_rubber_link" />
+  </joint>
+  <link name="right_little_MPR_link">
+    <inertial>
+      <origin xyz="-0.0128325084625531 -0.000169535036367907 0.00414185138835255" rpy="0 0 0" />
+      <mass value="0.00780801790172269" />
+      <inertia ixx="4.9601374847997E-07" ixy="1.78716765427135E-09" ixz="6.57954431514643E-08" iyy="6.06915374372489E-07" iyz="1.53111875564916E-08" izz="5.47971773303842E-07" />
+    </inertial>
+    <visual name="right_little_MPR_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/shared/finger_MPR_link.STL" />
+      </geometry>
+      <material name="right_revo3_aluminum" />
+    </visual>
+    <collision name="right_little_MPR_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MPR_link/finger_MPR_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_little_MPR_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MPR_link/finger_MPR_link_hull_001.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_little_MPR_link_hull_002">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MPR_link/finger_MPR_link_hull_002.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_little_MPR_link_hull_003">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MPR_link/finger_MPR_link_hull_003.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_little_MPR_joint" type="fixed">
+    <origin xyz="0.00520878541583809 -0.0350310955266299 0.0779578681715062" rpy="0 0 0" />
+    <parent link="right_hand_base_link" />
+    <child link="right_little_MPR_link" />
+  </joint>
+  <link name="right_little_MCP_link">
+    <inertial>
+      <origin xyz="-0.000701456595828581 -7.27699259815417E-05 0.0147631608875797" rpy="0 0 0" />
+      <mass value="0.0373487751423635" />
+      <inertia ixx="5.58735937651659E-06" ixy="-8.17726435928602E-10" ixz="1.52304995197644E-07" iyy="5.75791622849906E-06" iyz="7.06791538777553E-08" izz="2.2142086397979E-06" />
+    </inertial>
+    <visual name="right_little_MCP_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/shared/finger_MCP_link.STL" />
+      </geometry>
+      <material name="right_revo3_aluminum" />
+    </visual>
+    <collision name="right_little_MCP_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_little_MCP_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_001.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_little_MCP_link_hull_002">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_002.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_little_MCP_link_hull_003">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_003.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_little_MCP_link_hull_004">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_004.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_little_MCP_joint" type="revolute">
+    <origin xyz="-0.0113310206371046 0 0.0158284298467707" rpy="0 0 0" />
+    <parent link="right_little_MPR_link" />
+    <child link="right_little_MCP_link" />
+    <axis xyz="-1.2899796487881E-05 0.999999999916798 0" />
+    <limit lower="0.000000" upper="1.588250" effort="0.7" velocity="11.52" />
+    <dynamics damping="0.015" friction="0.008" />
+  </joint>
+  <link name="right_little_DIP_link">
+    <inertial>
+      <origin xyz="0.00213145324127021 3.42113472195926E-06 0.0164670909957722" rpy="0 0 0" />
+      <mass value="0.0319368137582288" />
+      <inertia ixx="6.2046001263775E-06" ixy="2.16685562251286E-13" ixz="-7.98054593069549E-07" iyy="6.40922995621248E-06" iyz="-8.19989518772342E-11" izz="1.58620331778127E-06" />
+    </inertial>
+    <visual name="right_little_DIP_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/shared/finger_DIP_link.STL" />
+      </geometry>
+      <material name="right_revo3_aluminum" />
+    </visual>
+    <collision name="right_little_DIP_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_DIP_link/finger_DIP_link_hull_000.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_little_DIP_joint" type="revolute">
+    <origin xyz="-0.00104903980837821 0 0.0404576674427937" rpy="0 0 0" />
+    <parent link="right_little_MCP_link" />
+    <child link="right_little_DIP_link" />
+    <axis xyz="-1.28997964880682E-05 0.999999999916798 0" />
+    <limit lower="0.000000" upper="1.640609" effort="0.7" velocity="11.52" />
+    <dynamics damping="0.015" friction="0.008" />
+  </joint>
+  <link name="right_little_DIP_rubber_link">
+    <inertial>
+      <origin xyz="0.00791876884185813 6.65123099902187E-06 0.023955231112988" rpy="0 0 0" />
+      <mass value="0.00121575230680635" />
+      <inertia ixx="1.84993711404156E-07" ixy="-1.93268205179207E-13" ixz="-9.72460366875722E-09" iyy="1.48219071796593E-07" iyz="1.59119049126032E-11" izz="8.69254131486977E-08" />
+    </inertial>
+    <visual name="right_little_DIP_rubber_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/shared/finger_DIP_rubber_link.STL" />
+      </geometry>
+      <material name="right_revo3_silicone_2162u" />
+    </visual>
+    <collision name="right_little_DIP_rubber_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_DIP_rubber_link/finger_DIP_rubber_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_little_DIP_rubber_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_DIP_rubber_link/finger_DIP_rubber_link_hull_001.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_little_DIP_rubber_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="right_little_DIP_link" />
+    <child link="right_little_DIP_rubber_link" />
+  </joint>
+  <link name="right_little_MCP_rubber_link">
+    <inertial>
+      <origin xyz="0.00399413486979852 2.43014074773895E-05 0.0211653636449921" rpy="0 0 0" />
+      <mass value="0.000585853549376107" />
+      <inertia ixx="5.79089220340767E-08" ixy="2.89142916725229E-11" ixz="1.59394930691036E-09" iyy="3.10098212804051E-08" iyz="-1.12409748706013E-11" izz="6.21260698799966E-08" />
+    </inertial>
+    <visual name="right_little_MCP_rubber_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/shared/finger_MCP_rubber_link.STL" />
+      </geometry>
+      <material name="right_revo3_silicone_2162u" />
+    </visual>
+    <collision name="right_little_MCP_rubber_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_rubber_link/finger_MCP_rubber_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_little_MCP_rubber_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/shared/finger_MCP_rubber_link/finger_MCP_rubber_link_hull_001.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_little_MCP_rubber_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="right_little_MCP_link" />
+    <child link="right_little_MCP_rubber_link" />
+  </joint>
+  <link name="right_palm_link">
+    <inertial>
+      <origin xyz="-0.00539360926249438 0.00318877032022474 0.0511861563831874" rpy="0 0 0" />
+      <mass value="0.0871829402228543" />
+      <inertia ixx="9.72369199560769E-05" ixy="2.54817802951983E-06" ixz="5.77460715930888E-06" iyy="6.08570777158101E-05" iyz="-4.50628329646783E-06" izz="7.978976312573E-05" />
+    </inertial>
+    <visual name="right_palm_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/right/right_palm_link.STL" />
+      </geometry>
+      <material name="right_revo3_white_pc" />
+    </visual>
+    <collision name="right_palm_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_001.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_002">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_002.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_003">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_003.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_004">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_004.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_005">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_005.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_006">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_006.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_007">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_007.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_008">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_008.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_009">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_009.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_010">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_010.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_011">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_011.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_012">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_012.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_013">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_013.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_014">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_014.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_015">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_015.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_016">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_016.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_017">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_017.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_018">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_018.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_019">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_019.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_020">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_020.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_021">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_021.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_022">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_022.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_023">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_023.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_024">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_024.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_025">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_025.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_026">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_026.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_027">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_027.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_028">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_028.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_029">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_029.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_030">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_030.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_031">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_031.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_032">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_032.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_033">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_033.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_034">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_034.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_035">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_035.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_036">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_036.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_037">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_037.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_038">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_038.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_039">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_039.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_040">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_040.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_041">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_041.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_042">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_042.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_link_hull_043">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_link/right_palm_link_hull_043.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_palm_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="right_hand_base_link" />
+    <child link="right_palm_link" />
+  </joint>
+  <link name="right_palm_rubber_link">
+    <inertial>
+      <origin xyz="0.0148902874657336 -0.00430939666469576 0.062500698007553" rpy="0 0 0" />
+      <mass value="0.00404466729020535" />
+      <inertia ixx="3.82320707415546E-06" ixy="1.08356420428529E-07" ixz="4.16852560295023E-07" iyy="2.03088203356756E-06" iyz="-6.09993359348742E-07" izz="1.98137876375025E-06" />
+    </inertial>
+    <visual name="right_palm_rubber_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/right/right_palm_rubber_link.STL" />
+      </geometry>
+      <material name="right_revo3_silicone_2162u" />
+    </visual>
+    <collision name="right_palm_rubber_link_hull_000">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_000.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_rubber_link_hull_001">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_001.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_rubber_link_hull_002">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_002.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_rubber_link_hull_003">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_003.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_rubber_link_hull_004">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_004.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_rubber_link_hull_005">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_005.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_rubber_link_hull_006">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_006.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_rubber_link_hull_007">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_007.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_rubber_link_hull_008">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_008.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_rubber_link_hull_009">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_009.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_rubber_link_hull_010">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_010.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_rubber_link_hull_011">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_011.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_rubber_link_hull_012">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_012.obj" />
+      </geometry>
+    </collision>
+    <collision name="right_palm_rubber_link_hull_013">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_013.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_palm_rubber_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="right_palm_link" />
+    <child link="right_palm_rubber_link" />
+  </joint>
+  <link name="right_palm_led_link">
+    <inertial>
+      <origin xyz="-0.0245784375490117 0.00111359173785941 0.0478659767996057" rpy="0 0 0" />
+      <mass value="0.0026762924852647" />
+      <inertia ixx="2.81628339300207E-07" ixy="-9.28224610176558E-10" ixz="5.04210585910301E-09" iyy="1.41120373774223E-07" iyz="3.32911531199322E-10" izz="1.41890088869523E-07" />
+    </inertial>
+    <visual name="right_palm_led_link_visual_0">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/hands/visual/right/right_palm_LED_link.STL" />
+      </geometry>
+      <material name="right_revo3_led_cyan" />
+    </visual>
+  </link>
+  <joint name="right_palm_led_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="right_palm_link" />
+    <child link="right_palm_led_link" />
+  </joint>
+</robot>

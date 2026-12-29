@@ -1,9 +1,8 @@
 # Generate MJCF and USD locally
 
-> **Since release 20261025, customers must generate MJCF and USD on their own
-> machines.** Git contains URDF models, meshes/textures and these conversion
-> tools. Generated `*_system/mjcf/` and `*_system/usd/` directories are ignored.
-> **从 20261025 起，客户需要自行运行转换脚本生成 MJCF 和 USD；克隆仓库不会包含这两类产物。**
+> **Since release 20261025, users must generate MJCF and USD locally.**
+> Git contains URDF models, meshes/textures, and these conversion tools.
+> Generated `*_system/mjcf/` and `*_system/usd/` directories are ignored.
 
 ## Commands
 
@@ -17,7 +16,8 @@ Run from the downloaded repository after preparing the appropriate environment:
 No conversion arguments are required. Each script locates the model directories
 relative to itself, so invoking it by an absolute path from another directory
 also works. Neither conversion requires ROS, Xacro, robot drivers or the
-maintainer's source workspace. The public 20261025 release contains 29 URDFs;
+maintainer's source workspace. The repository contains 31 URDFs (including
+`revo3_system/revo3_21dof` and `revo3_system/revo3_13dof`);
 the scripts convert all packaged URDFs present in the supported system folders.
 
 | Entry point | Default | Output per URDF |
@@ -74,10 +74,12 @@ python3 -c 'from isaaclab.app import AppLauncher; print("Isaac Lab available")'
 
 The converter starts Isaac Sim once for the batch, uses fixed bases, merges fixed
 joints, sets drive stiffness/damping to zero, disables body gravity, enables
-self-collision and uses solver iterations 16/4. It retains the Revo3 trimmed
-palm and 32 thumb collision hulls per hand. Exported files are reopened to check
-collision/physics settings, colors and screen textures. These are the validated
-conversion defaults; application controllers remain the user's responsibility.
+self-collision and uses solver iterations 16/4. It retains the Revo3 21-DoF trimmed
+palm and 32 thumb collision hulls per hand, and preserves the explicit pre-decomposed
+convex hulls (`*_hull_NNN`) of Revo3 13-DoF as `convexHull` without re-running VHACD.
+Exported files are reopened to check collision/physics settings, colors and screen
+textures. These are the validated conversion defaults; application controllers remain
+the user's responsibility.
 
 Flattening removes generated configuration USD layers and sidecars. Images
 remain external: preserve the system's `meshes/` directory and its relative

@@ -1,0 +1,879 @@
+{
+  "sku": "DBR1",
+  "urdf_name": "BC_Revo3_URDF_DBR1_V0W0_V100",
+  "method": {
+    "samples_per_direction": 8000,
+    "seeds": [
+      351,
+      352
+    ],
+    "units": "mm",
+    "distance": "area-uniform samples to nearest triangle, unsigned Euclidean",
+    "convex_surface": "Manifold boolean union of per-part hulls",
+    "chamfer": "arithmetic mean of both directed means",
+    "sampled_hausdorff": "larger directed sample maximum, not a bound",
+    "clearance": "All contacts counted, including penetrations below 0.1 mm.",
+    "simulations": "Reference contact tests on the v7 convex meshes used by this URDF."
+  },
+  "inventory": {
+    "hulls_per_hand": 139,
+    "shared_4finger_geoms_per_hand": 56,
+    "unique_hulls_in_sku": 97,
+    "max_verts_per_hull": 40
+  },
+  "merged_rigid_bodies": {
+    "finger_DIP_link + finger_DIP_rubber_link": {
+      "rigid_hulls": 1,
+      "rubber_hulls": 2,
+      "total_hulls": 3,
+      "body_count": 1,
+      "visual_to_collision": {
+        "mean": 0.3697,
+        "p95": 0.8174,
+        "max": 1.2913
+      },
+      "collision_to_visual": {
+        "mean": 0.2188,
+        "p95": 0.5114,
+        "max": 1.2219
+      },
+      "sampled_hausdorff": 1.2913,
+      "chamfer": 0.29425,
+      "volume_ratio": 0.9751
+    },
+    "finger_MCP_link + finger_MCP_rubber_link": {
+      "rigid_hulls": 5,
+      "rubber_hulls": 2,
+      "total_hulls": 7,
+      "body_count": 1,
+      "visual_to_collision": {
+        "mean": 0.473,
+        "p95": 1.5492,
+        "max": 4.1217
+      },
+      "collision_to_visual": {
+        "mean": 0.3783,
+        "p95": 2.0541,
+        "max": 3.5818
+      },
+      "sampled_hausdorff": 4.1217,
+      "chamfer": 0.42565,
+      "volume_ratio": 1.0967
+    },
+    "right_thumb_DIP_link + right_thumb_DIP_rubber_link": {
+      "rigid_hulls": 1,
+      "rubber_hulls": 2,
+      "total_hulls": 3,
+      "body_count": 1,
+      "visual_to_collision": {
+        "mean": 0.4481,
+        "p95": 1.1955,
+        "max": 2.1893
+      },
+      "collision_to_visual": {
+        "mean": 0.3233,
+        "p95": 1.0671,
+        "max": 2.2194
+      },
+      "sampled_hausdorff": 2.2194,
+      "chamfer": 0.3857,
+      "volume_ratio": 0.9877
+    },
+    "right_thumb_MCP_link + right_thumb_MCP_rubber_link": {
+      "rigid_hulls": 4,
+      "rubber_hulls": 2,
+      "total_hulls": 6,
+      "body_count": 1,
+      "visual_to_collision": {
+        "mean": 0.5531,
+        "p95": 1.7705,
+        "max": 5.0075
+      },
+      "collision_to_visual": {
+        "mean": 0.4751,
+        "p95": 1.9054,
+        "max": 4.386
+      },
+      "sampled_hausdorff": 5.0075,
+      "chamfer": 0.5141,
+      "volume_ratio": 1.0527
+    }
+  },
+  "parts": {
+    "right_base_link": {
+      "visual_faces": 2136,
+      "hulls": 2,
+      "hull_vertices": 80,
+      "min_hull_volume_mm3": 4688.159085,
+      "min_hull_face_area_mm2": 3.100069174623899,
+      "convex_mm": {
+        "visual_to_collision": {
+          "mean": 0.0683,
+          "p95": 0.3244,
+          "max": 0.7477
+        },
+        "collision_to_visual": {
+          "mean": 0.0633,
+          "p95": 0.3,
+          "max": 0.6898
+        },
+        "sampled_hausdorff": 0.7477,
+        "chamfer": 0.0658,
+        "volume_ratio": 0.9898
+      },
+      "max_hull_vertices": 40,
+      "convex_vol_ratio": 0.99
+    },
+    "right_palm_link": {
+      "visual_faces": 25139,
+      "hulls": 44,
+      "hull_vertices": 1164,
+      "min_hull_volume_mm3": 282.479958,
+      "min_hull_face_area_mm2": 0.014313954217801383,
+      "convex_mm": {
+        "visual_to_collision": {
+          "mean": 0.6092,
+          "p95": 1.5149,
+          "max": 2.7601
+        },
+        "collision_to_visual": {
+          "mean": 0.7766,
+          "p95": 3.1639,
+          "max": 4.8352
+        },
+        "sampled_hausdorff": 4.8352,
+        "chamfer": 0.6929,
+        "volume_ratio": 1.1526
+      },
+      "max_hull_vertices": 28,
+      "convex_vol_ratio": 1.339
+    },
+    "right_palm_rubber_link": {
+      "visual_faces": 2020,
+      "hulls": 14,
+      "hull_vertices": 351,
+      "min_hull_volume_mm3": 182.277311,
+      "min_hull_face_area_mm2": 0.029303713059165765,
+      "convex_mm": {
+        "visual_to_collision": {
+          "mean": 0.2501,
+          "p95": 0.8115,
+          "max": 1.143
+        },
+        "collision_to_visual": {
+          "mean": 0.2872,
+          "p95": 0.9455,
+          "max": 3.5428
+        },
+        "sampled_hausdorff": 3.5428,
+        "chamfer": 0.26865,
+        "volume_ratio": 1.5527
+      },
+      "max_hull_vertices": 28,
+      "convex_vol_ratio": 1.747
+    },
+    "right_thumb_CMC_link": {
+      "visual_faces": 8932,
+      "hulls": 8,
+      "hull_vertices": 224,
+      "min_hull_volume_mm3": 202.417431,
+      "min_hull_face_area_mm2": 0.025963483145077893,
+      "convex_mm": {
+        "visual_to_collision": {
+          "mean": 0.613,
+          "p95": 1.6372,
+          "max": 2.5362
+        },
+        "collision_to_visual": {
+          "mean": 0.8148,
+          "p95": 2.8575,
+          "max": 5.585
+        },
+        "sampled_hausdorff": 5.585,
+        "chamfer": 0.7139,
+        "volume_ratio": 1.9044
+      },
+      "max_hull_vertices": 28,
+      "convex_vol_ratio": 2.654
+    },
+    "right_thumb_CMR_link": {
+      "visual_faces": 4832,
+      "hulls": 6,
+      "hull_vertices": 168,
+      "min_hull_volume_mm3": 217.149502,
+      "min_hull_face_area_mm2": 0.1369234685069238,
+      "convex_mm": {
+        "visual_to_collision": {
+          "mean": 0.4717,
+          "p95": 2.0043,
+          "max": 2.9094
+        },
+        "collision_to_visual": {
+          "mean": 0.4339,
+          "p95": 1.9424,
+          "max": 3.6111
+        },
+        "sampled_hausdorff": 3.6111,
+        "chamfer": 0.4528,
+        "volume_ratio": 1.376
+      },
+      "max_hull_vertices": 28,
+      "convex_vol_ratio": 1.516
+    },
+    "right_thumb_DIP_link": {
+      "visual_faces": 4518,
+      "hulls": 1,
+      "hull_vertices": 40,
+      "min_hull_volume_mm3": 10455.283382,
+      "min_hull_face_area_mm2": 2.889922437858704,
+      "convex_mm": {
+        "merged_solid_exterior": true,
+        "visual_to_collision": {
+          "mean": 0.4481,
+          "p95": 1.1955,
+          "max": 2.1893
+        },
+        "collision_to_visual": {
+          "mean": 0.3233,
+          "p95": 1.0671,
+          "max": 2.2194
+        },
+        "sampled_hausdorff": 2.2194,
+        "chamfer": 0.3857,
+        "volume_ratio": 0.9877
+      },
+      "max_hull_vertices": 40,
+      "convex_vol_ratio": 0.968
+    },
+    "right_thumb_DIP_rubber_link": {
+      "visual_faces": 5410,
+      "hulls": 2,
+      "hull_vertices": 80,
+      "min_hull_volume_mm3": 1931.664333,
+      "min_hull_face_area_mm2": 0.5639276685267558,
+      "convex_mm": {
+        "merged_solid_exterior": true,
+        "visual_to_collision": {
+          "mean": 0.4481,
+          "p95": 1.1955,
+          "max": 2.1893
+        },
+        "collision_to_visual": {
+          "mean": 0.3233,
+          "p95": 1.0671,
+          "max": 2.2194
+        },
+        "sampled_hausdorff": 2.2194,
+        "chamfer": 0.3857,
+        "volume_ratio": 0.9877
+      },
+      "max_hull_vertices": 28,
+      "convex_vol_ratio": 2.561
+    },
+    "right_thumb_MCP_link": {
+      "visual_faces": 5516,
+      "hulls": 4,
+      "hull_vertices": 128,
+      "min_hull_volume_mm3": 4445.535311,
+      "min_hull_face_area_mm2": 0.55927147552383,
+      "convex_mm": {
+        "merged_solid_exterior": true,
+        "visual_to_collision": {
+          "mean": 0.5531,
+          "p95": 1.7705,
+          "max": 5.0075
+        },
+        "collision_to_visual": {
+          "mean": 0.4751,
+          "p95": 1.9054,
+          "max": 4.386
+        },
+        "sampled_hausdorff": 5.0075,
+        "chamfer": 0.5141,
+        "volume_ratio": 1.0527
+      },
+      "max_hull_vertices": 32,
+      "convex_vol_ratio": 1.057
+    },
+    "right_thumb_MCP_rubber_link": {
+      "visual_faces": 3102,
+      "hulls": 2,
+      "hull_vertices": 62,
+      "min_hull_volume_mm3": 96.738352,
+      "min_hull_face_area_mm2": 0.04482180872698479,
+      "convex_mm": {
+        "merged_solid_exterior": true,
+        "visual_to_collision": {
+          "mean": 0.5531,
+          "p95": 1.7705,
+          "max": 5.0075
+        },
+        "collision_to_visual": {
+          "mean": 0.4751,
+          "p95": 1.9054,
+          "max": 4.386
+        },
+        "sampled_hausdorff": 5.0075,
+        "chamfer": 0.5141,
+        "volume_ratio": 1.0527
+      },
+      "max_hull_vertices": 26,
+      "convex_vol_ratio": 2.197
+    },
+    "finger_DIP_link": {
+      "visual_faces": 4758,
+      "hulls": 1,
+      "hull_vertices": 40,
+      "min_hull_volume_mm3": 8863.044304,
+      "min_hull_face_area_mm2": 1.9816614821695555,
+      "convex_mm": {
+        "merged_solid_exterior": true,
+        "visual_to_collision": {
+          "mean": 0.3697,
+          "p95": 0.8174,
+          "max": 1.2913
+        },
+        "collision_to_visual": {
+          "mean": 0.2188,
+          "p95": 0.5114,
+          "max": 1.2219
+        },
+        "sampled_hausdorff": 1.2913,
+        "chamfer": 0.29425,
+        "volume_ratio": 0.9751
+      },
+      "max_hull_vertices": 40,
+      "convex_vol_ratio": 0.94
+    },
+    "finger_DIP_rubber_link": {
+      "visual_faces": 5096,
+      "hulls": 2,
+      "hull_vertices": 80,
+      "min_hull_volume_mm3": 2227.949309,
+      "min_hull_face_area_mm2": 0.021468680296552196,
+      "convex_mm": {
+        "merged_solid_exterior": true,
+        "visual_to_collision": {
+          "mean": 0.3697,
+          "p95": 0.8174,
+          "max": 1.2913
+        },
+        "collision_to_visual": {
+          "mean": 0.2188,
+          "p95": 0.5114,
+          "max": 1.2219
+        },
+        "sampled_hausdorff": 1.2913,
+        "chamfer": 0.29425,
+        "volume_ratio": 0.9751
+      },
+      "max_hull_vertices": 28,
+      "convex_vol_ratio": 2.218
+    },
+    "finger_MCP_link": {
+      "visual_faces": 6106,
+      "hulls": 5,
+      "hull_vertices": 160,
+      "min_hull_volume_mm3": 565.691486,
+      "min_hull_face_area_mm2": 0.02728644784384128,
+      "convex_mm": {
+        "merged_solid_exterior": true,
+        "visual_to_collision": {
+          "mean": 0.473,
+          "p95": 1.5492,
+          "max": 4.1217
+        },
+        "collision_to_visual": {
+          "mean": 0.3783,
+          "p95": 2.0541,
+          "max": 3.5818
+        },
+        "sampled_hausdorff": 4.1217,
+        "chamfer": 0.42565,
+        "volume_ratio": 1.0967
+      },
+      "max_hull_vertices": 32,
+      "convex_vol_ratio": 1.09
+    },
+    "finger_MCP_rubber_link": {
+      "visual_faces": 1998,
+      "hulls": 2,
+      "hull_vertices": 64,
+      "min_hull_volume_mm3": 1530.08327,
+      "min_hull_face_area_mm2": 0.9261755905694621,
+      "convex_mm": {
+        "merged_solid_exterior": true,
+        "visual_to_collision": {
+          "mean": 0.473,
+          "p95": 1.5492,
+          "max": 4.1217
+        },
+        "collision_to_visual": {
+          "mean": 0.3783,
+          "p95": 2.0541,
+          "max": 3.5818
+        },
+        "sampled_hausdorff": 4.1217,
+        "chamfer": 0.42565,
+        "volume_ratio": 1.0967
+      },
+      "max_hull_vertices": 24,
+      "convex_vol_ratio": 1.511
+    },
+    "finger_MPR_link": {
+      "visual_faces": 7360,
+      "hulls": 4,
+      "hull_vertices": 102,
+      "min_hull_volume_mm3": 432.259522,
+      "min_hull_face_area_mm2": 0.10812567964684061,
+      "convex_mm": {
+        "visual_to_collision": {
+          "mean": 0.7213,
+          "p95": 2.882,
+          "max": 3.9796
+        },
+        "collision_to_visual": {
+          "mean": 0.6718,
+          "p95": 2.6235,
+          "max": 4.3553
+        },
+        "sampled_hausdorff": 4.3553,
+        "chamfer": 0.69655,
+        "volume_ratio": 0.7416
+      },
+      "max_hull_vertices": 18,
+      "convex_vol_ratio": 0.57
+    }
+  },
+  "simulations": [
+    {
+      "mujoco": "3.12.0",
+      "poses_deg": {
+        "right": {
+          "index": [
+            69.153,
+            8.752,
+            81.561,
+            100.259,
+            48.556,
+            2.755
+          ],
+          "middle": [
+            69.45,
+            2.09,
+            99.292,
+            79.192,
+            50.388,
+            7.393
+          ],
+          "object": [
+            50.78,
+            7.71,
+            83.52,
+            94.19,
+            37.78,
+            0
+          ]
+        }
+      },
+      "centers_mm": {
+        "right": [
+          66.7,
+          37.6,
+          120.96
+        ]
+      },
+      "radius_mm": 19.2,
+      "cylinder_axis": "y",
+      "cylinder_half_length_mm": 35,
+      "results": {
+        "13dof_right/urdf/convex": {
+          "pass": true,
+          "joints": 13,
+          "collision_geoms": 139,
+          "clearance": {
+            "open": {
+              "frames": 1,
+              "frames_with_contacts": 0
+            },
+            "half_grasp": {
+              "frames": 1,
+              "frames_with_contacts": 0
+            },
+            "index_combined": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "index_MCP": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "index_DIP": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "middle_combined": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "middle_MCP": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "middle_DIP": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "ring_combined": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "ring_MCP": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "ring_DIP": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "little_combined": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "little_MCP": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "little_DIP": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "thumb_combined": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "thumb_MCP": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "thumb_DIP": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "thumb_root_grid": {
+              "frames": 3721,
+              "frames_with_contacts": 0
+            }
+          },
+          "functional": {
+            "index_pinch": {
+              "pass": true,
+              "max_depth_mm": {
+                "right_index_DIP_rubber_link / right_thumb_DIP_rubber_link": 0.1699168
+              }
+            },
+            "middle_pinch": {
+              "pass": true,
+              "max_depth_mm": {
+                "right_middle_DIP_rubber_link / right_thumb_DIP_rubber_link": 0.5886317
+              }
+            },
+            "sphere": {
+              "pass": true,
+              "max_depth_mm": {
+                "right_thumb_DIP_rubber_link / sphere": 1.0497073,
+                "right_index_DIP_rubber_link / sphere": 0.3293394
+              }
+            },
+            "cylinder": {
+              "pass": true,
+              "max_depth_mm": {
+                "cylinder / right_thumb_DIP_rubber_link": 1.1166595,
+                "cylinder / right_index_DIP_rubber_link": 0.3481434
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "mujoco": "4.1.0",
+      "poses_deg": {
+        "right": {
+          "index": [
+            69.153,
+            8.752,
+            81.561,
+            100.259,
+            48.556,
+            2.755
+          ],
+          "middle": [
+            69.45,
+            2.09,
+            99.292,
+            79.192,
+            50.388,
+            7.393
+          ],
+          "object": [
+            50.78,
+            7.71,
+            83.52,
+            94.19,
+            37.78,
+            0
+          ]
+        }
+      },
+      "centers_mm": {
+        "right": [
+          66.7,
+          37.6,
+          120.96
+        ]
+      },
+      "radius_mm": 19.2,
+      "cylinder_axis": "y",
+      "cylinder_half_length_mm": 35,
+      "results": {
+        "13dof_right/urdf/convex": {
+          "pass": true,
+          "joints": 13,
+          "collision_geoms": 139,
+          "clearance": {
+            "open": {
+              "frames": 1,
+              "frames_with_contacts": 0
+            },
+            "half_grasp": {
+              "frames": 1,
+              "frames_with_contacts": 0
+            },
+            "index_combined": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "index_MCP": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "index_DIP": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "middle_combined": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "middle_MCP": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "middle_DIP": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "ring_combined": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "ring_MCP": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "ring_DIP": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "little_combined": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "little_MCP": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "little_DIP": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "thumb_combined": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "thumb_MCP": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "thumb_DIP": {
+              "frames": 61,
+              "frames_with_contacts": 0
+            },
+            "thumb_root_grid": {
+              "frames": 3721,
+              "frames_with_contacts": 0
+            }
+          },
+          "functional": {
+            "index_pinch": {
+              "pass": true,
+              "max_depth_mm": {
+                "right_index_DIP_rubber_link / right_thumb_DIP_rubber_link": 0.1695158
+              }
+            },
+            "middle_pinch": {
+              "pass": true,
+              "max_depth_mm": {
+                "right_middle_DIP_rubber_link / right_thumb_DIP_rubber_link": 0.5863498
+              }
+            },
+            "sphere": {
+              "pass": true,
+              "max_depth_mm": {
+                "right_thumb_DIP_rubber_link / sphere": 1.0497071,
+                "right_index_DIP_rubber_link / sphere": 0.3293394
+              }
+            },
+            "cylinder": {
+              "pass": true,
+              "max_depth_mm": {
+                "cylinder / right_thumb_DIP_rubber_link": 1.115378,
+                "cylinder / right_index_DIP_rubber_link": 0.3480952
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "sha256": {
+    "meshes/hands/collision/right/right_base_link/SOURCE.json": "afd1b46526dffd6b373ea41186efccb8ceb51fdeade86146f10973a758ccd3c5",
+    "meshes/hands/collision/right/right_base_link/right_base_link_hull_000.obj": "f6585d90065028ad12e69b938f3e1ad8c52048fd3d195a9a8172c4c03ffe2c3a",
+    "meshes/hands/collision/right/right_base_link/right_base_link_hull_001.obj": "fe741365e5b39828f3feaaf2fb769c6dffa1940b1afec4b85f0e140e068d40ee",
+    "meshes/hands/collision/right/right_palm_link/SOURCE.json": "375b6ae825a5326eba073789f735679e4d92aaae30c30c60708f2c9fd0f95a63",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_000.obj": "c902d797d6fca0f43aab4e270997da30273c741be791df5d6a99e79100e2699f",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_001.obj": "02bb0a0cc9aa49163c33b25f49da997b3f748c72f848c35fade91ad515e420be",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_002.obj": "724d98b495dc1f9316c00e9afc1cd2077b0e8c5f6bb6ab4953b076b154c42345",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_003.obj": "0af6cc8d69c030b8ff787257609ed75fc47256bf2a977d436671fb8a3d09775b",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_004.obj": "d705ff3fb84bfa3e88ee4a6ad1f1f25ac0faae1785111ec5e64b8d8309b8d395",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_005.obj": "7b46371ffd3c95e04ed5273a6ee4a7494dc59c39467670dfffff7b201039c185",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_006.obj": "d51c7e03ef665fc0f4f2f20c9e5ee724fb7296876799f865a0ee6a528188747e",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_007.obj": "fb9e0699d3c5f0a0d9a5725cbf2922a7f1628de38d045b59c6bd0c32ed94d1f2",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_008.obj": "4b63dd35ea9b3c23638de281430de554ef3c2c19069bb310324010d18b8c5632",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_009.obj": "80f86246f55b4bd42dd97955ebbedebb02c4000247dde1328b5c897fef8366ac",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_010.obj": "851d57be18b0a598e39e439c40ee04227c1ac3192e68471d00803aef60549cb4",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_011.obj": "49493b12b3af6c4b4d97c3d033400edd7e45ef0d3aa0aded1572407cd1c4d468",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_012.obj": "e69681c7a7111762ac5585ec1ca83bf21b19a35172f7e95cdcac2b167d7cb774",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_013.obj": "133b7874cbf663bbc8102802793e26f0c839f1bd3177dc557cf214efdda079ad",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_014.obj": "7b67fb51b29fbb0f61eeec439d47c4cce53431c7a33197479ba61d4e8231e9fc",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_015.obj": "ee2ee63e2b123781a9f8cdb349378875e24fac8c1bd908d82863ca4315c88025",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_016.obj": "dd9967c1d213362c7f2afc3329096d80838e8c5c3226600f75996762dddcaec6",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_017.obj": "3286d91eee1dc504dc061c03187322605d96418689e97bfc847a6e537b4ba26a",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_018.obj": "79c450c572dfcd05af206d4374070ec5b5523018078c37b0aa9087a1eb346ec0",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_019.obj": "1312e8ab9857bd1c3bcf3a5532d307739951f28fd556930acddb7e0118bc4a1e",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_020.obj": "cddfed6e3bc15366363dd384796200c41b053bdbfdb543d98f5addafd16ef898",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_021.obj": "493628eaada1a0626c6ea302e05edb58a577dbeadcabaf806e769029cb361f30",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_022.obj": "886aefc3256ca0a03576de84e5db1ca1862dd8c02098afa35f8c30883ed04e41",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_023.obj": "dde7a8731c29546d2494a235f2c74e9cdb2af1a68dfae7d7df10b19c8148ce42",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_024.obj": "7e7ce48a0187a1c62837db3d3981222e504ab47247353f35fafcc759b67d0e66",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_025.obj": "7c0bd6549f5b29b4a15b7e46fbe9c6608c350e24b341819ca13f56bed5420dbb",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_026.obj": "740d0bdf3bc05878915a0ea5378e163ffb170644439ed00ed16b39394f6206c6",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_027.obj": "e51c51b4d97ff52da81226d1cebe2f3ede25c4151da45fc0f28a4ee2d55fc835",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_028.obj": "1d85aeebdd0add5a1087c834059639a3a97bb88e49232a92e7836f47d0a8061b",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_029.obj": "71090d5fe46fb151da4efdc01f89760d065f6f3558b25d7e1369d38ea4dc6bf0",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_030.obj": "f121f2bc118996eb209b75a47df7053bb99fe46f412e36ed4d2d4c22e3f7d057",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_031.obj": "cec838a5f00a32727dce1932a513407ae31e0358f7407dfc498fac7e4ec0ed30",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_032.obj": "e3456bf3ad9e686573bf3bc3ade06b09a8dbf8cafc92d1fa2cdd6a36276e0466",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_033.obj": "9706637ed33d51e28615fc85ec4ade4a0b7c7aae42a0a5e47ee6c3cde81be5dd",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_034.obj": "ca1a897f7107bb1e6b82da59c4532ff1d322462cc6fa702dd57a6f68e9b6bd6a",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_035.obj": "77d65544794dd2273a5cb45e4f79d5bdca50f67b60e097e31aa713e429f420ac",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_036.obj": "be98ab376742878d2f8e98f8f256e2a8386e05d21f069ebdf9e2149e43f2845d",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_037.obj": "3d1fe30c688fcd637b6cf944af03e187d1e96d9918db8cc19fe064bee00c70df",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_038.obj": "3022a8437ac70a6556f528ccefc5c0bd2fe1cc11a07e92527961855fc0fa9ebb",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_039.obj": "a79201dd30c6cd51c144cea2b3cf32ff75ab6eb60480caa712320ba6a478682b",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_040.obj": "63b8045a0544106a724c31c41aee262f9db623d0629da206971deb3a2025429d",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_041.obj": "48047f758a66a66f1a0ffd1ccae34aff8658daab25bedc8ddd8e219a1405e0e3",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_042.obj": "54b5e735bfb2136c97aa0862e254607e744f536190f60da2aedbe0b5fe08b486",
+    "meshes/hands/collision/right/right_palm_link/right_palm_link_hull_043.obj": "074a328be23a6bde86a9b7b239758a94efaaf446c8df6d78d96bb73f0b2975de",
+    "meshes/hands/collision/right/right_palm_rubber_link/SOURCE.json": "ece8ba6fec5f253a4a23597a21a8c82e6565ca95d3418a983802ed270a61c0e1",
+    "meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_000.obj": "d5d279d18fecb63584b8b3e6a4d7e7526ea41cfcbd52c5eaac89e7ff949fbea2",
+    "meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_001.obj": "03fc81d9b3fa5bb8e13e58a3c58471bf3d1adbc820fb5a19a44657ca349c166e",
+    "meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_002.obj": "ce4ecf575fcca31d78b4f7a71ab1cb31cf10d9bfca74a1938500b480411668d9",
+    "meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_003.obj": "360788085ca69480a637603d2d1593653162c169a56673a59257dc47f9f02e14",
+    "meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_004.obj": "80dbc195f67c4de84585afd3bd594d4974f0153b76db291cd594db184699e2ac",
+    "meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_005.obj": "8212604707670a7c0eba29357b8cffb1623e1c223aaccb85d018284e2d1f69a7",
+    "meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_006.obj": "6036cbb0bf062a338a2efa8eabb277725052378c1abfb761d0be0cfd0f8e84f2",
+    "meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_007.obj": "9fff11804c08c167a46e2a4c0ea99338e99ded60841b4a7f472da2126295695d",
+    "meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_008.obj": "c86d13cb019b7cce1875aa1ab9acca7ecb85416665008f8889af6cba0171521f",
+    "meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_009.obj": "da1ff769a97169dfca0cfe12091678e729455505c802d49994d738d619a49f1d",
+    "meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_010.obj": "ff2a346f939cb3767aacfefa9acb07c98372f5f072894f8f14ab41c25f6fca27",
+    "meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_011.obj": "b745e889130fd7f6f70f7ece7dcf45bbb1178e20e2a26ab2cd63286ff1990947",
+    "meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_012.obj": "8d74ef750a68db485b4cf853f21d5ecf6b270cfe1f94516b8fe7adbcce977648",
+    "meshes/hands/collision/right/right_palm_rubber_link/right_palm_rubber_link_hull_013.obj": "afb740379b3d1f2f4baa2bfdebd1f03fe6dceb56d617688dae7597ce9a76c5fc",
+    "meshes/hands/collision/right/right_thumb_CMC_link/SOURCE.json": "774228435b51286323a5f704ece2e642d5ad5aa3e63f9f9f6b1660dffbe68321",
+    "meshes/hands/collision/right/right_thumb_CMC_link/right_thumb_CMC_link_hull_000.obj": "0b843ba7aa3b9eedaefaf711238eb5f14fbe557c60f7f4c47139a6541f32f80f",
+    "meshes/hands/collision/right/right_thumb_CMC_link/right_thumb_CMC_link_hull_001.obj": "e89f92414ffc25a09d8f859a493ae357836de6bbbaa50bc2aa1e2627f769b8b0",
+    "meshes/hands/collision/right/right_thumb_CMC_link/right_thumb_CMC_link_hull_002.obj": "e95fc7a65cb69178beeeab2594ff1bf6b8e267712e19b6e04cc5d7583f702bf3",
+    "meshes/hands/collision/right/right_thumb_CMC_link/right_thumb_CMC_link_hull_003.obj": "ef2ffd19d9f5402e9b4d1ba636dbb487278462b1a3f86bb5c31ae7fecab4561b",
+    "meshes/hands/collision/right/right_thumb_CMC_link/right_thumb_CMC_link_hull_004.obj": "24b66fb3af44ad9b77f279fa469f4c610fce0e5e8595a824d6e1499b794b890b",
+    "meshes/hands/collision/right/right_thumb_CMC_link/right_thumb_CMC_link_hull_005.obj": "28948766b07f8b10677860a52c80682fb74d149f1123d98583dbbb4342aea00a",
+    "meshes/hands/collision/right/right_thumb_CMC_link/right_thumb_CMC_link_hull_006.obj": "047ebf5e4fffca471bd10882e21cc0e6c3dd2853bbb32d8924c00916c4d39d62",
+    "meshes/hands/collision/right/right_thumb_CMC_link/right_thumb_CMC_link_hull_007.obj": "a29b282c1681d1b46b20f9d48d1478479b7b131bf5fe649931c7c2cbfe0973fe",
+    "meshes/hands/collision/right/right_thumb_CMR_link/SOURCE.json": "25104cd3dad1dc5e8ca8f61f4d8496ed71f6da4457315cf282c7cd7e04ccdb63",
+    "meshes/hands/collision/right/right_thumb_CMR_link/right_thumb_CMR_link_hull_000.obj": "1e3f09b302c36fc322998d48f09c092726aa5e4b8485eb2c9ca1a430683deb57",
+    "meshes/hands/collision/right/right_thumb_CMR_link/right_thumb_CMR_link_hull_001.obj": "d9f387bf29db23c1ad23ad067497bb43b3dcdfc9ff95854390f42f5d154adab1",
+    "meshes/hands/collision/right/right_thumb_CMR_link/right_thumb_CMR_link_hull_002.obj": "8078d98a6f96bba1ac2f5919a18fe464ac8a98985dda3de52cbc66152b606d37",
+    "meshes/hands/collision/right/right_thumb_CMR_link/right_thumb_CMR_link_hull_003.obj": "97d72d3d864e6853e34761a447bbf26571d1adcd3b3dafde28ad3487c48b3172",
+    "meshes/hands/collision/right/right_thumb_CMR_link/right_thumb_CMR_link_hull_004.obj": "c7c0104c635693721100215a44bc6b7cfdf751d15857af5091345dd8921b7a50",
+    "meshes/hands/collision/right/right_thumb_CMR_link/right_thumb_CMR_link_hull_005.obj": "4582c01d651c24b5098f39dcac6a00a80dc20900c7b6a84724232e3c8baf4562",
+    "meshes/hands/collision/right/right_thumb_DIP_link/SOURCE.json": "8f05389eb61e7355bbdfc56f1488fd1c0674e3cc3eb6b5c2431f00b8dfe1b20f",
+    "meshes/hands/collision/right/right_thumb_DIP_link/right_thumb_DIP_link_hull_000.obj": "7f4c0556329c8f9ee10fcc834d009c14a840e57367f2dd4ff8aa12c535b78733",
+    "meshes/hands/collision/right/right_thumb_DIP_rubber_link/SOURCE.json": "c2074a67c23efe5204edeb467b388b4941097f9c8c77e16e1826f53c2cf0d6f8",
+    "meshes/hands/collision/right/right_thumb_DIP_rubber_link/right_thumb_DIP_rubber_link_hull_000.obj": "efa22c41ab8f1494b2380ea7f5c8b39c45def32677c94cea8adf8eb4d17be779",
+    "meshes/hands/collision/right/right_thumb_DIP_rubber_link/right_thumb_DIP_rubber_link_hull_001.obj": "5f2f8082bf1b171a5a1c83f75a39cf1b909eee20887643f87b7961f0c0124669",
+    "meshes/hands/collision/right/right_thumb_MCP_link/SOURCE.json": "a3083b73cf67044a83e312f33182b9759e399b51b196a06c459e03cd6c8643bd",
+    "meshes/hands/collision/right/right_thumb_MCP_link/right_thumb_MCP_link_hull_000.obj": "dff77ed891cab5720333b7eb9ee91cb1851b8bbfe57c9c56e7f8ced3739b708d",
+    "meshes/hands/collision/right/right_thumb_MCP_link/right_thumb_MCP_link_hull_001.obj": "8d0980ebeb93e90f0d288f2f868983c50070564ff59c99a39f16e077d6ea1623",
+    "meshes/hands/collision/right/right_thumb_MCP_link/right_thumb_MCP_link_hull_002.obj": "fa48264aab0ca3f782211a46fb067d976c6171b475f365646a086b9a603fdf02",
+    "meshes/hands/collision/right/right_thumb_MCP_link/right_thumb_MCP_link_hull_003.obj": "b1d77ad26145c11acc078e8c35e3ea6ef00af69beac2d31a820a70bc4d4abc9d",
+    "meshes/hands/collision/right/right_thumb_MCP_rubber_link/SOURCE.json": "0e5908c7ea23101590f73b340854077ae160a58bae954292567282ada1e6a8be",
+    "meshes/hands/collision/right/right_thumb_MCP_rubber_link/right_thumb_MCP_rubber_link_hull_000.obj": "6cc6e207198fa2caa0fcc08e04cdcfaca19e72a1112bbb3be04325864abc154e",
+    "meshes/hands/collision/right/right_thumb_MCP_rubber_link/right_thumb_MCP_rubber_link_hull_001.obj": "915d4e802d6ae7542af65e8e8b4e034aaa9367e375b84b86901ec355ce0f2b3e",
+    "meshes/hands/collision/shared/finger_DIP_link/SOURCE.json": "5a6500239943bb696fa111e2bc15544945e987952aea2152abc149892b4c8113",
+    "meshes/hands/collision/shared/finger_DIP_link/finger_DIP_link_hull_000.obj": "90ee8b8604adee26d540d388c91a73899cc48939434d93f85387d5d0858f6af8",
+    "meshes/hands/collision/shared/finger_DIP_rubber_link/SOURCE.json": "4aa574508327b56c53f1f681667b43f6417618e1da5e1d269b85e7cddd99e199",
+    "meshes/hands/collision/shared/finger_DIP_rubber_link/finger_DIP_rubber_link_hull_000.obj": "c93cba7863558efa0874bfadb77bd2d7643bc57d07ae6df6c8c180bee5e6e499",
+    "meshes/hands/collision/shared/finger_DIP_rubber_link/finger_DIP_rubber_link_hull_001.obj": "02e668f6961bf4b52cf021ea8f963c40e9432be5c7c90f90c5c7b579c16f7917",
+    "meshes/hands/collision/shared/finger_MCP_link/SOURCE.json": "ce047cf1386bcf2b2ed43f362e4f676e17f5ebe32a8ae107eb1297ce56feb181",
+    "meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_000.obj": "14a32f455670ad632c8f22845552da47a46f78b0a49c65bcaa7d1f888820595c",
+    "meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_001.obj": "4651ee3d81fcd0ac4a24dbfcde1cee32eb699752eb689d39813b857c591dc4c8",
+    "meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_002.obj": "99e55ff76d10083b507bc2e96bb1794c58efc45215e54606f47aecfeede4b593",
+    "meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_003.obj": "975ad331f3c59c22b3ca35368e559d350eed0a8995e48e52fc2f76947daacdf6",
+    "meshes/hands/collision/shared/finger_MCP_link/finger_MCP_link_hull_004.obj": "eaeaa88a06d1e2a26480a4cf5371afe42c6647be086c685f5f84895d11995cf7",
+    "meshes/hands/collision/shared/finger_MCP_rubber_link/SOURCE.json": "9b6d5e369d034874798e7ff117e8735f0a39c6073d396d5d4373ed457e53c487",
+    "meshes/hands/collision/shared/finger_MCP_rubber_link/finger_MCP_rubber_link_hull_000.obj": "85177d1221e3c55d09addf4dc5b0e252d981b72f313bf46d78431af15994a283",
+    "meshes/hands/collision/shared/finger_MCP_rubber_link/finger_MCP_rubber_link_hull_001.obj": "17ebcd4971a55234249514bb32ceb9399141174aeda12d2bce5fa81ea62188b0",
+    "meshes/hands/collision/shared/finger_MPR_link/SOURCE.json": "996cba8f6c48fa315e3b408f83f9275ddfa1bd6f13d63a4de502476fd6cbc03c",
+    "meshes/hands/collision/shared/finger_MPR_link/finger_MPR_link_hull_000.obj": "6bdb83ed28d31d600cf74d6a9311be1b3bb43e0b3720f588bbe1480198506da8",
+    "meshes/hands/collision/shared/finger_MPR_link/finger_MPR_link_hull_001.obj": "8cda77b5f2f5f5edd729700200a3e6f373bfb042c7308ab45aa05e75dd0a5980",
+    "meshes/hands/collision/shared/finger_MPR_link/finger_MPR_link_hull_002.obj": "ba8fbbe8274dfe7e25385ad5926e993f9f2ccc5991c559025809651002f47341",
+    "meshes/hands/collision/shared/finger_MPR_link/finger_MPR_link_hull_003.obj": "501cf1057fbbdf2a8ad2244647f537ca95c8333d639e79050e418a58b90a2c3b",
+    "meshes/hands/visual/right/right_base_link.STL": "ee2834b805cb0ebe412d266614411ef04a442a0f5cd09d402c9c9da2a35a452f",
+    "meshes/hands/visual/right/right_palm_LED_link.STL": "b459170826eb2decc1a6c08276aa4825dc3fc6b26267a4c9107170324e43043f",
+    "meshes/hands/visual/right/right_palm_link.STL": "172a14d5b095d53767bcbb728651d300046c34c55619f0556ab6400eb395a06b",
+    "meshes/hands/visual/right/right_palm_rubber_link.STL": "10e010327f36d4dbed35a9adb240cd756490ea3457211a79cbee4b3273187f32",
+    "meshes/hands/visual/right/right_thumb_CMC_link.STL": "d746297d88fa5d61a0c9012ba1f65573b27e7a14738034e0690dd8954150911e",
+    "meshes/hands/visual/right/right_thumb_CMR_link.STL": "2798bab9712c2380c6250fe92993b8047366dc37a2a4c6b0bcfac9b2f893772f",
+    "meshes/hands/visual/right/right_thumb_DIP_link.STL": "67752e4aacf33f5b0ae62f0c714766dd9a6cc40b6d7f475140c3033671ebe7b4",
+    "meshes/hands/visual/right/right_thumb_DIP_rubber_link.STL": "8e44524c38e615216c9ae4ac90d1724d583bdead46079a63d87c5ed71909f903",
+    "meshes/hands/visual/right/right_thumb_MCP_link.STL": "a2c3a2058d7663b2dd6643be0c406ee3986429e52af4c7122ba1fd764b91d1c8",
+    "meshes/hands/visual/right/right_thumb_MCP_rubber_link.STL": "777f84a6980efa61224c804bf57676993b00767fd6fb7cb4f8b244c56f90b491",
+    "meshes/hands/visual/shared/finger_DIP_link.STL": "758d302612940120d5f02e4fa3cbb1db7da4b8a5e9f4b542b1782fab62631c9b",
+    "meshes/hands/visual/shared/finger_DIP_rubber_link.STL": "0d49455e36e8cdcae89a771f1c5c5e08be377f9eb91f6c18fed747c71b23bbd0",
+    "meshes/hands/visual/shared/finger_MCP_link.STL": "1072ee49d3baafacd87d5e640105c13e4a4a2ee4b47aeb3d4e939cde45e33659",
+    "meshes/hands/visual/shared/finger_MCP_rubber_link.STL": "4a7d9821742f4b8b9fb9750864873327d1aa92e9da6c96a78dfb0082198d608a",
+    "meshes/hands/visual/shared/finger_MPR_link.STL": "ef89143235b59c57750b2f25845c3dca52642c66f296d5fd51c813c4a3218196",
+    "urdf/BC_Revo3_URDF_DBR1_V0W0_V100.urdf": "66f1b2dc620050d69ef74161d08c6c29d00d37dcfe24fe0626bbb796dff93346"
+  }
+}

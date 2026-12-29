@@ -1,0 +1,92 @@
+{
+  "source_visual_stl": "left/left_palm_rubber_link.STL",
+  "source_sha256": "f6a92d70c2912a65c398eaa59e3c2bd487738f37321f013b3f8af1b1236dfafa",
+  "generator": "Revo3 v7 convex decomposition",
+  "num_hulls": 14,
+  "hulls": [
+    {
+      "file": "left_palm_rubber_link_hull_000.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "0bb69e407f13bf8a5602aac7da0c7a19d13c1383c82cdd8abe38638730858a6e"
+    },
+    {
+      "file": "left_palm_rubber_link_hull_001.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "6a90a77fc102665cb2ca3cd9c84cc06bf5fe20d44a0bdf3acfc12c4ab588b784"
+    },
+    {
+      "file": "left_palm_rubber_link_hull_002.obj",
+      "verts": 19,
+      "faces": 34,
+      "sha256": "d478a94c5a1f9752e9405f8782e0e24608f7aa76ab05d29841e83587b5c567a6"
+    },
+    {
+      "file": "left_palm_rubber_link_hull_003.obj",
+      "verts": 18,
+      "faces": 32,
+      "sha256": "2001942c21b7e46faa814173dcbf1fb997cdf3a10851871697fe9b4f9a2ac9c5"
+    },
+    {
+      "file": "left_palm_rubber_link_hull_004.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "52b689d65fd60285cb98ce196d1da8b481bd27fd773343e3979197b6f5221ec9"
+    },
+    {
+      "file": "left_palm_rubber_link_hull_005.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "9ddc50f9f545e48d3a079b7e284ec0cb4583a430c0c01566cbeea9fe142755bc"
+    },
+    {
+      "file": "left_palm_rubber_link_hull_006.obj",
+      "verts": 24,
+      "faces": 44,
+      "sha256": "4accaddfe3b11b993604381c097d2fe0a75e0d7ffbdb50114b28a10c393f8dea"
+    },
+    {
+      "file": "left_palm_rubber_link_hull_007.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "4e26b95ed6c3c19538b85875a9f7c19bb74dc7d6ee2b652e1c7c42c53a9950a8"
+    },
+    {
+      "file": "left_palm_rubber_link_hull_008.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "e54260071dfc72cdf4b7c6a649a25cfdef7cc665775dc81d05b6754597cbe909"
+    },
+    {
+      "file": "left_palm_rubber_link_hull_009.obj",
+      "verts": 20,
+      "faces": 36,
+      "sha256": "8009034d31529826a99a560c6ab4d0b9158a0db71e5da78eee89ff01e0de7956"
+    },
+    {
+      "file": "left_palm_rubber_link_hull_010.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "4ec699138a2ab9a896f715c54aa5445927b655ada22166ec00c9a0f4b28f5884"
+    },
+    {
+      "file": "left_palm_rubber_link_hull_011.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "c1387fb4b411aa197b85a4e02ee7bda5114a78db7d1b65351aeb059149915140"
+    },
+    {
+      "file": "left_palm_rubber_link_hull_012.obj",
+      "verts": 18,
+      "faces": 32,
+      "sha256": "86dbbe1c866d4dc49669113b3b40d57df8ac1c0f45aca9355a681047ab1c7d62"
+    },
+    {
+      "file": "left_palm_rubber_link_hull_013.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "cb07f2576e572cb5e196c776de82ba0b7f3245373a6423b96bceb101533c3aa8"
+    }
+  ]
+}

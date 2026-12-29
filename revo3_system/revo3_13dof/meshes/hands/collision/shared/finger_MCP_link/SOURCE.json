@@ -1,0 +1,38 @@
+{
+  "source_visual_stl": "shared/finger_MCP_link.STL",
+  "source_sha256": "1072ee49d3baafacd87d5e640105c13e4a4a2ee4b47aeb3d4e939cde45e33659",
+  "generator": "Revo3 v7 convex decomposition",
+  "num_hulls": 5,
+  "hulls": [
+    {
+      "file": "finger_MCP_link_hull_000.obj",
+      "verts": 32,
+      "faces": 60,
+      "sha256": "14a32f455670ad632c8f22845552da47a46f78b0a49c65bcaa7d1f888820595c"
+    },
+    {
+      "file": "finger_MCP_link_hull_001.obj",
+      "verts": 32,
+      "faces": 60,
+      "sha256": "4651ee3d81fcd0ac4a24dbfcde1cee32eb699752eb689d39813b857c591dc4c8"
+    },
+    {
+      "file": "finger_MCP_link_hull_002.obj",
+      "verts": 32,
+      "faces": 60,
+      "sha256": "99e55ff76d10083b507bc2e96bb1794c58efc45215e54606f47aecfeede4b593"
+    },
+    {
+      "file": "finger_MCP_link_hull_003.obj",
+      "verts": 32,
+      "faces": 60,
+      "sha256": "975ad331f3c59c22b3ca35368e559d350eed0a8995e48e52fc2f76947daacdf6"
+    },
+    {
+      "file": "finger_MCP_link_hull_004.obj",
+      "verts": 32,
+      "faces": 60,
+      "sha256": "eaeaa88a06d1e2a26480a4cf5371afe42c6647be086c685f5f84895d11995cf7"
+    }
+  ]
+}

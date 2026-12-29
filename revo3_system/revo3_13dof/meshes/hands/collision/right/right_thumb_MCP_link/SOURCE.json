@@ -1,0 +1,32 @@
+{
+  "source_visual_stl": "right/right_thumb_MCP_link.STL",
+  "source_sha256": "a2c3a2058d7663b2dd6643be0c406ee3986429e52af4c7122ba1fd764b91d1c8",
+  "generator": "Revo3 v7 convex decomposition",
+  "num_hulls": 4,
+  "hulls": [
+    {
+      "file": "right_thumb_MCP_link_hull_000.obj",
+      "verts": 32,
+      "faces": 60,
+      "sha256": "dff77ed891cab5720333b7eb9ee91cb1851b8bbfe57c9c56e7f8ced3739b708d"
+    },
+    {
+      "file": "right_thumb_MCP_link_hull_001.obj",
+      "verts": 32,
+      "faces": 60,
+      "sha256": "8d0980ebeb93e90f0d288f2f868983c50070564ff59c99a39f16e077d6ea1623"
+    },
+    {
+      "file": "right_thumb_MCP_link_hull_002.obj",
+      "verts": 32,
+      "faces": 60,
+      "sha256": "fa48264aab0ca3f782211a46fb067d976c6171b475f365646a086b9a603fdf02"
+    },
+    {
+      "file": "right_thumb_MCP_link_hull_003.obj",
+      "verts": 32,
+      "faces": 60,
+      "sha256": "b1d77ad26145c11acc078e8c35e3ea6ef00af69beac2d31a820a70bc4d4abc9d"
+    }
+  ]
+}

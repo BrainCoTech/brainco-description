@@ -1,0 +1,32 @@
+{
+  "source_visual_stl": "shared/finger_MPR_link.STL",
+  "source_sha256": "ef89143235b59c57750b2f25845c3dca52642c66f296d5fd51c813c4a3218196",
+  "generator": "Revo3 v7 convex decomposition",
+  "num_hulls": 4,
+  "hulls": [
+    {
+      "file": "finger_MPR_link_hull_000.obj",
+      "verts": 18,
+      "faces": 32,
+      "sha256": "6bdb83ed28d31d600cf74d6a9311be1b3bb43e0b3720f588bbe1480198506da8"
+    },
+    {
+      "file": "finger_MPR_link_hull_001.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "8cda77b5f2f5f5edd729700200a3e6f373bfb042c7308ab45aa05e75dd0a5980"
+    },
+    {
+      "file": "finger_MPR_link_hull_002.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "ba8fbbe8274dfe7e25385ad5926e993f9f2ccc5991c559025809651002f47341"
+    },
+    {
+      "file": "finger_MPR_link_hull_003.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "501cf1057fbbdf2a8ad2244647f537ca95c8333d639e79050e418a58b90a2c3b"
+    }
+  ]
+}

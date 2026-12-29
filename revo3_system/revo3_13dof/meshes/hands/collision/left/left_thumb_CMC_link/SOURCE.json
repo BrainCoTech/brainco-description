@@ -1,0 +1,56 @@
+{
+  "source_visual_stl": "left/left_thumb_CMC_link.STL",
+  "source_sha256": "05f443fa59558c4b2c7180ec297346185be72fa134cd10d3835d01fc205a25cf",
+  "generator": "Revo3 v7 convex decomposition",
+  "num_hulls": 8,
+  "hulls": [
+    {
+      "file": "left_thumb_CMC_link_hull_000.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "8a08c9b20dc088111afb204759526f8eebeae74befb948e2b58b665a4e85cb4c"
+    },
+    {
+      "file": "left_thumb_CMC_link_hull_001.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "42f648018b2403e879bdb35c659745275231cd6a7eeec7191db925cec5c296fa"
+    },
+    {
+      "file": "left_thumb_CMC_link_hull_002.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "c70e069fec075c20243ded87cb369b35639bb4ffe34ba7ea425d253e2da62de8"
+    },
+    {
+      "file": "left_thumb_CMC_link_hull_003.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "ee16b43bce23e14b7e3172a5d104028ef713ef2a318760e6464b2073a0fd4f39"
+    },
+    {
+      "file": "left_thumb_CMC_link_hull_004.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "c9b8bd54df11001c6400875e91cb5af2f52c91c1f3e3a79272362d0cc2bb695d"
+    },
+    {
+      "file": "left_thumb_CMC_link_hull_005.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "92321f5c1c0aef2ec0a2dfd163747bbde3a1be4f64f8b1c49c9b8b63598e7666"
+    },
+    {
+      "file": "left_thumb_CMC_link_hull_006.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "7821dd5b04351d0ab49c08df261d0e115d6dddd1503ccceee87125959d0b9373"
+    },
+    {
+      "file": "left_thumb_CMC_link_hull_007.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "62d56a7bf92dbc83d96911633c2a7bd9ab8387e256d79f202e3cfdadf8805d1f"
+    }
+  ]
+}

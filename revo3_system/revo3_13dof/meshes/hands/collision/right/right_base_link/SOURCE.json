@@ -1,0 +1,20 @@
+{
+  "source_visual_stl": "right/right_base_link.STL",
+  "source_sha256": "ee2834b805cb0ebe412d266614411ef04a442a0f5cd09d402c9c9da2a35a452f",
+  "generator": "Revo3 v7 convex decomposition",
+  "num_hulls": 2,
+  "hulls": [
+    {
+      "file": "right_base_link_hull_000.obj",
+      "verts": 40,
+      "faces": 76,
+      "sha256": "f6585d90065028ad12e69b938f3e1ad8c52048fd3d195a9a8172c4c03ffe2c3a"
+    },
+    {
+      "file": "right_base_link_hull_001.obj",
+      "verts": 40,
+      "faces": 76,
+      "sha256": "fe741365e5b39828f3feaaf2fb769c6dffa1940b1afec4b85f0e140e068d40ee"
+    }
+  ]
+}

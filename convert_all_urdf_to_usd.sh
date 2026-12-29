@@ -10,7 +10,8 @@ DRY_RUN=0
 FLATTEN=1
 SYSTEMS=(
   "revo2_system"
-  "revo3_system"
+  "revo3_system/revo3_21dof"
+  "revo3_system/revo3_13dof"
   "revoarm_system"
   "revotron_system"
   "flexiv_system"

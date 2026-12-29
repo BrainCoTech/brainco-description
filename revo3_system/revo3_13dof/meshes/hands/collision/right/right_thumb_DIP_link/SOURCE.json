@@ -1,0 +1,14 @@
+{
+  "source_visual_stl": "right/right_thumb_DIP_link.STL",
+  "source_sha256": "67752e4aacf33f5b0ae62f0c714766dd9a6cc40b6d7f475140c3033671ebe7b4",
+  "generator": "Revo3 v7 convex decomposition",
+  "num_hulls": 1,
+  "hulls": [
+    {
+      "file": "right_thumb_DIP_link_hull_000.obj",
+      "verts": 40,
+      "faces": 76,
+      "sha256": "7f4c0556329c8f9ee10fcc834d009c14a840e57367f2dd4ff8aa12c535b78733"
+    }
+  ]
+}

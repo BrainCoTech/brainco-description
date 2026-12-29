@@ -1,0 +1,14 @@
+{
+  "source_visual_stl": "shared/finger_DIP_link.STL",
+  "source_sha256": "758d302612940120d5f02e4fa3cbb1db7da4b8a5e9f4b542b1782fab62631c9b",
+  "generator": "Revo3 v7 convex decomposition",
+  "num_hulls": 1,
+  "hulls": [
+    {
+      "file": "finger_DIP_link_hull_000.obj",
+      "verts": 40,
+      "faces": 76,
+      "sha256": "90ee8b8604adee26d540d388c91a73899cc48939434d93f85387d5d0858f6af8"
+    }
+  ]
+}

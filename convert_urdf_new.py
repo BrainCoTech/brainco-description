@@ -261,7 +261,7 @@ def flatten_usd(output_path: str) -> tuple[int, int]:
     return remove_generated_sidecars(str(output_path))
 
 
-def configure_v4_usd(output_path: str, full_v4: bool):
+def configure_v4_usd(output_path: str, full_v4: bool, expected_explicit_hulls: int | None = None):
     """Persist v4 settings on the robot without creating a simulation world."""
     from pxr import PhysxSchema, Usd, UsdPhysics, UsdShade
     from revo3_collision_v4 import apply_collision_settings
@@ -276,7 +276,7 @@ def configure_v4_usd(output_path: str, full_v4: bool):
         while instances := [prim for prim in stage.Traverse() if prim.IsInstance()]:
             for prim in instances:
                 prim.SetInstanceable(False)
-    summary = apply_collision_settings(stage)
+    summary = apply_collision_settings(stage, expected_explicit_hulls=expected_explicit_hulls)
     for prim in stage.Traverse():
         if prim.GetRelationship("material:binding").HasAuthoredTargets():
             UsdShade.MaterialBindingAPI.Apply(prim)
@@ -292,14 +292,14 @@ def configure_v4_usd(output_path: str, full_v4: bool):
     print(f"Applied backtrim_v4 collision settings: {summary}")
 
 
-def verify_v4_usd(output_path: str, full_v4: bool):
+def verify_v4_usd(output_path: str, full_v4: bool, expected_explicit_hulls: int | None = None):
     """Re-read the saved file, including a flattened export, and check settings."""
     from pxr import PhysxSchema, Usd, UsdPhysics
     from revo3_collision_v4 import verify_collision_settings
 
     stage = Usd.Stage.Open(str(output_path))
     stage.GetRootLayer().Reload()
-    summary = verify_collision_settings(stage)
+    summary = verify_collision_settings(stage, expected_explicit_hulls=expected_explicit_hulls)
     for prim in stage.Traverse():
         if full_v4 and prim.IsInstance():
             raise RuntimeError(f"v4 export still contains an instance: {prim.GetPath()}")
@@ -445,6 +445,17 @@ def main(args_cli):
     if not os.path.isabs(dest_path):
         dest_path = os.path.abspath(dest_path)
 
+    expected_explicit_hulls = None
+    collider_type = args_cli.collision_type
+    if args_cli.v4:
+        from revo3_collision_v4 import all_explicit_hulls, explicit_hull_count
+
+        n_explicit = explicit_hull_count(urdf_path)
+        if n_explicit > 0:
+            expected_explicit_hulls = n_explicit
+            if all_explicit_hulls(urdf_path):
+                collider_type = "convex_hull"
+
     urdf_converter_cfg = UrdfConverterCfg(
         asset_path=urdf_path,
         usd_dir=os.path.dirname(dest_path),
@@ -452,7 +463,7 @@ def main(args_cli):
         fix_base=args_cli.fix_base,
         merge_fixed_joints=args_cli.merge_joints,
         force_usd_conversion=True,
-        collider_type=args_cli.collision_type,
+        collider_type=collider_type,
         joint_drive=UrdfConverterCfg.JointDriveCfg(
             gains=UrdfConverterCfg.JointDriveCfg.PDGainsCfg(
                 stiffness=args_cli.joint_stiffness,
@@ -470,7 +481,7 @@ def main(args_cli):
     print("-" * 80)
     print(f"Input URDF file: {urdf_path}")
     print(f"Output USD file: {dest_path}")
-    print(f"Collision type:  {args_cli.collision_type}")
+    print(f"Collision type:  {collider_type}")
     print("URDF importer config:")
     print_dict(urdf_converter_cfg.to_dict(), nesting=0)
     print("-" * 80)
@@ -482,7 +493,11 @@ def main(args_cli):
     if removed_references:
         print(f"Pruned unresolved USD references: {removed_references}")
     if args_cli.v4:
-        configure_v4_usd(urdf_converter.usd_path, full_v4=args_cli.full_v4)
+        configure_v4_usd(
+            urdf_converter.usd_path,
+            full_v4=args_cli.full_v4,
+            expected_explicit_hulls=expected_explicit_hulls,
+        )
     if args_cli.flatten:
         removed_layers, removed_sidecars = flatten_usd(urdf_converter.usd_path)
         print(f"Flattened USD file: {urdf_converter.usd_path}")
@@ -492,7 +507,11 @@ def main(args_cli):
             print(f"Removed generated sidecar files: {removed_sidecars}")
     configure_visual_textures(urdf_path, urdf_converter.usd_path)
     if args_cli.v4:
-        verify_v4_usd(urdf_converter.usd_path, full_v4=args_cli.full_v4)
+        verify_v4_usd(
+            urdf_converter.usd_path,
+            full_v4=args_cli.full_v4,
+            expected_explicit_hulls=expected_explicit_hulls,
+        )
     verify_visual_materials(urdf_path, urdf_converter.usd_path)
     print("-" * 80)
     print("-" * 80)

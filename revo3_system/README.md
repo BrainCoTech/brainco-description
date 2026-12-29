@@ -1,41 +1,62 @@
 # revo3_system
 
 > **Default MJCF and USD must be generated locally since 20261025.**
-> This repository ships URDF, assets and conversion tools. From its root, run
+> This repository ships URDF, assets, and conversion tools. From the repository root, run
 > `./convert_all_urdf_to_mjcf.sh` (default: URDF inertia) or
 > `./convert_all_urdf_to_usd.sh` (default: flattened USD, requires Isaac Lab / Isaac Sim).
-> **客户需要自行生成 MJCF 和 USD。** See [conversion setup](../CONVERSION.md).
+> See [conversion setup](../CONVERSION.md).
 
-An optional [reviewed right-hand collision snapshot (2026-10-27)](optimized/right_20261027/README.md)
-is provided separately with ready-to-load MJCF/USD, 144 convex instances and 90 unique meshes.
-This snapshot preserves the original visuals and includes integrity checks and validation notes.
-It does not change the canonical URDFs or the default conversion workflow.
-最新版右手碰撞资产见上述独立目录，包含可直接加载的模型、共享凸包及说明。
+`revo3_system` contains standalone **BrainCo Revo3** dexterous hand assets, organized into two parallel, fully self-contained sub-packages by degree-of-freedom configuration:
 
-Self-contained URDF + mesh bundle.
+- [`revo3_21dof/`](revo3_21dof/README.md): **21-DoF** left and right hands (unsuffixed, MX tactile, and MT tactile variants, plus a reviewed right-hand optimized collision snapshot).
+- [`revo3_13dof/`](revo3_13dof/README.md): **13-DoF** (`DBL1` / `DBR1`, `V0W0_V100`) left and right hands with 139 pre-decomposed convex hulls per hand.
 
-```
+## Version Comparison
+
+| Preview | Package | Active DoF | Finger Structure | Tactile Variants | Canonical URDFs | Collision Geometry | MJCF and USD |
+| --- | --- | ---: | --- | --- | --- | --- | --- |
+| <img src="../visualizations/revo3_system/urdf/revo3_left.png" alt="revo3_21dof_left" width="88"><br><img src="../visualizations/revo3_system/urdf/revo3_right.png" alt="revo3_21dof_right" width="88"> | [`revo3_21dof/`](revo3_21dof/README.md) | **21** | Thumb 5 DoF (`CMP/CMR/MCP/PIP/DIP`) + 4 fingers × 4 DoF (`MPR/MCP/PIP/DIP`) | Base, `_mx_touch`, `_mt_touch` | 6 (`revo3_{left,right}{,_mx_touch,_mt_touch}.urdf`) | Backtrim palm + 32 thumb CMR hulls (`v4`) | [Reviewed right snapshot](revo3_21dof/optimized/right_20261027/README.md) (144 hulls, MJCF + USD) |
+| <img src="../visualizations/revo3_system/urdf/BC_Revo3_URDF_DBL1_V0W0_V100.png" alt="Revo3 13-DoF left hand (DBL1)" width="88"><br><img src="../visualizations/revo3_system/urdf/BC_Revo3_URDF_DBR1_V0W0_V100.png" alt="Revo3 13-DoF right hand (DBR1)" width="88"> | [`revo3_13dof/`](revo3_13dof/README.md) | **13** | Thumb 4 DoF (`CMC/CMR/MCP/DIP`) + Index 3 DoF (`MPR/MCP/DIP`) + Middle/Ring/Little × 2 DoF (`MCP/DIP`) | Base (non-tactile) | 2 ([DBL1](revo3_13dof/urdf/BC_Revo3_URDF_DBL1_V0W0_V100.urdf), [DBR1](revo3_13dof/urdf/BC_Revo3_URDF_DBR1_V0W0_V100.urdf)) | Explicit v7 merged-solid convex hulls (**139 hulls/hand**, ≤ 40 verts/hull, 0 initial self-contacts) | [Generate locally](../CONVERSION.md) |
+
+## Directory Layout
+
+```text
 revo3_system/
-├── meshes/
-│   ├── arm/{visual,collision}/
-│   ├── body/{visual,collision}/        # if applicable
-│   ├── connector/{visual,collision}/
-│   └── hands/{visual,collision}/
-└── urdf/
-    └── *.urdf
+├── README.md
+├── revo3_21dof/                        # Revo3 21-DoF left & right hands
+│   ├── README.md
+│   ├── meshes/hands/{visual,collision}/
+│   ├── optimized/right_20261027/       # Reviewed 21-DoF right-hand MJCF/USD snapshot
+│   ├── tools/                          # Appearance generation utility
+│   ├── urdf/                           # 6 canonical URDFs (base / MX / MT × left / right)
+│   └── validation/                     # Joint-limit validation records
+└── revo3_13dof/                        # Revo3 13-DoF (DBL1 / DBR1) left & right hands
+    ├── README.md
+    ├── meshes/hands/{visual,collision}/
+    ├── urdf/                           # 2 canonical URDFs (BC_Revo3_URDF_{DBL1,DBR1}_V0W0_V100.urdf)
+    └── validation/                     # v7 collision audit JSONs & verify_assets.py
 ```
 
-URDFs reference meshes via RELATIVE paths (`../meshes/...`), so the
-folder is fully self-contained — no ROS package resolution required.
-For Revo3 configurations, unsuffixed URDFs have no tactile markers;
-`*_mx_touch.urdf` selects MX and `*_mt_touch.urdf` selects MT.
-All three variants share the same physical geometry.
-RViz / MoveIt / urdfpy / pybullet all resolve relative
-`<mesh filename>` against the URDF file's directory.
+Each sub-package is fully self-contained: all URDFs resolve their meshes via relative paths (`../meshes/hands/...`), with no ROS package resolution required.
 
-Right-hand joint bounds were updated on 2026-11-07 from the user-defined spreadsheet,
-with 11 joint ranges changed and thumb CMR retained at 0–106 degrees. Joint zeros, origins,
-axes and encoder biases are unchanged. The full 21-joint ranges are recorded in
-[the snapshot manifest](optimized/right_20261027/collision_manifest.json) under
-`physics.joint_limits_rad`. Historical validation reports retain their original ranges;
-see [the current limit checks](validation/right_joint_limits_20261107.json).
+## Quick Start
+
+Run from the repository root:
+
+```bash
+# 1. Generate local MJCF and/or USD for all models (including both revo3_21dof and revo3_13dof)
+./convert_all_urdf_to_mjcf.sh
+./convert_all_urdf_to_usd.sh            # requires Isaac Lab / Isaac Sim
+
+# 2. Verify asset integrity (Python 3.10+ standard library; add --runtime for MuJoCo / OpenUSD checks)
+python3 revo3_system/revo3_21dof/optimized/right_20261027/verify_assets.py
+python3 revo3_system/revo3_13dof/validation/verify_assets.py
+```
+
+## Path Migration Note
+
+Existing 21-DoF assets previously located directly under `revo3_system/{urdf,meshes,optimized,tools,validation}/` have been moved intact into `revo3_system/revo3_21dof/`:
+
+- `revo3_system/urdf/revo3_*.urdf` -> `revo3_system/revo3_21dof/urdf/revo3_*.urdf`
+- `revo3_system/optimized/right_20261027/` -> `revo3_system/revo3_21dof/optimized/right_20261027/`
+- `revo3_system/meshes/hands/` -> `revo3_system/revo3_21dof/meshes/hands/`

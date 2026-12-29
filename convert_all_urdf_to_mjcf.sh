@@ -9,7 +9,8 @@ PYTHON_CMD="${MJCF_PYTHON:-python3}"
 
 SYSTEMS=(
   "revo2_system"
-  "revo3_system"
+  "revo3_system/revo3_21dof"
+  "revo3_system/revo3_13dof"
   "revoarm_system"
   "revotron_system"
   "flexiv_system"

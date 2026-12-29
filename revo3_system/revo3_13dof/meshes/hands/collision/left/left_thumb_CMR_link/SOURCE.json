@@ -1,0 +1,44 @@
+{
+  "source_visual_stl": "left/left_thumb_CMR_link.STL",
+  "source_sha256": "a3c2a56bbc31a6be3b1b25a7da616b22f16a31428db9f21dbe159a75263d810b",
+  "generator": "Revo3 v7 convex decomposition",
+  "num_hulls": 6,
+  "hulls": [
+    {
+      "file": "left_thumb_CMR_link_hull_000.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "eefedad8fb055ede3a6df310023d2181a938836af37c9dded3882fec27d2ae64"
+    },
+    {
+      "file": "left_thumb_CMR_link_hull_001.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "a6680aab71c9e6cee770f63eaefb7cfd0d38db61e4550376490918cb4be95710"
+    },
+    {
+      "file": "left_thumb_CMR_link_hull_002.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "d325d98083f072850889256b2027426a90179e77487dd9a5808451dc143580ae"
+    },
+    {
+      "file": "left_thumb_CMR_link_hull_003.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "48b52163e469637fe4e748a5783229e5bc5a8249c92a9beb99ff44ead09942eb"
+    },
+    {
+      "file": "left_thumb_CMR_link_hull_004.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "ebb0996f4dcea06eca48c85da5dc3fb479c82883ea72926a75bf0a963d43f7df"
+    },
+    {
+      "file": "left_thumb_CMR_link_hull_005.obj",
+      "verts": 28,
+      "faces": 52,
+      "sha256": "4bce6d13b455793cea2ab29d924f639b5b28bf9d9f893fcdc2895624892ae66e"
+    }
+  ]
+}

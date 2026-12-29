@@ -1,0 +1,20 @@
+{
+  "source_visual_stl": "shared/finger_DIP_rubber_link.STL",
+  "source_sha256": "0d49455e36e8cdcae89a771f1c5c5e08be377f9eb91f6c18fed747c71b23bbd0",
+  "generator": "Revo3 v7 convex decomposition",
+  "num_hulls": 2,
+  "hulls": [
+    {
+      "file": "finger_DIP_rubber_link_hull_000.obj",
+      "verts": 40,
+      "faces": 76,
+      "sha256": "c93cba7863558efa0874bfadb77bd2d7643bc57d07ae6df6c8c180bee5e6e499"
+    },
+    {
+      "file": "finger_DIP_rubber_link_hull_001.obj",
+      "verts": 40,
+      "faces": 76,
+      "sha256": "02e668f6961bf4b52cf021ea8f963c40e9432be5c7c90f90c5c7b579c16f7917"
+    }
+  ]
+}
