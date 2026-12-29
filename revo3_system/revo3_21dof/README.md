@@ -8,7 +8,23 @@
 
 Navigation: [Repository README](../../README.md) · [`revo3_system` overview](../README.md) · Sibling package: [`revo3_13dof`](../revo3_13dof/README.md)
 
-Self-contained **Revo3 21-DoF** left & right dexterous hand URDF + mesh bundle (base / MX / MT tactile variants).
+The **Revo3 21-DoF** package includes left and right hands in three variants.
+Basic has no tactile markers. Touch ML and Touch MX use different marker layouts.
+
+## Model files
+
+Each filename follows `BC_Revo3_URDF_<SKU>_<hardware>_<stage>.urdf`.
+The URDF robot name and locally generated MJCF and USD files use the same stem.
+
+| Variant | Hardware | Left hand | Right hand |
+| --- | --- | --- | --- |
+| Basic | `V0W0` | [`BC_Revo3_URDF_UBL1_V0W0_V100.urdf`](urdf/BC_Revo3_URDF_UBL1_V0W0_V100.urdf) | [`BC_Revo3_URDF_UBR1_V0W0_V100.urdf`](urdf/BC_Revo3_URDF_UBR1_V0W0_V100.urdf) |
+| Touch ML | `V1W1` | [`BC_Revo3_URDF_UTL1_V1W1_V100.urdf`](urdf/BC_Revo3_URDF_UTL1_V1W1_V100.urdf) | [`BC_Revo3_URDF_UTR1_V1W1_V100.urdf`](urdf/BC_Revo3_URDF_UTR1_V1W1_V100.urdf) |
+| Touch MX | `V2W2` | [`BC_Revo3_URDF_UTL2_V2W2_V100.urdf`](urdf/BC_Revo3_URDF_UTL2_V2W2_V100.urdf) | [`BC_Revo3_URDF_UTR2_V2W2_V100.urdf`](urdf/BC_Revo3_URDF_UTR2_V2W2_V100.urdf) |
+
+When migrating from the previous standalone filenames, use Basic for unsuffixed files,
+Touch ML for `_mt_touch`, and Touch MX for `_mx_touch`. The rename preserves all link names,
+joint names, and tactile marker positions.
 
 An optional [reviewed right-hand collision snapshot (2026-10-27)](optimized/right_20261027/README.md)
 is provided separately with ready-to-load MJCF/USD, 144 convex instances and 90 unique meshes.
@@ -26,24 +42,14 @@ revo3_system/revo3_21dof/
 │   └── right_20261027/                 # Reviewed right-hand MJCF/USD convex snapshot
 ├── tools/
 │   └── build_left_appearance.py
-├── urdf/
-│   ├── revo3_left.urdf                 # Left hand, no tactile markers
-│   ├── revo3_left_mx_touch.urdf        # Left hand, MX tactile markers
-│   ├── revo3_left_mt_touch.urdf        # Left hand, MT tactile markers
-│   ├── revo3_right.urdf                # Right hand, no tactile markers
-│   ├── revo3_right_mx_touch.urdf       # Right hand, MX tactile markers
-│   └── revo3_right_mt_touch.urdf       # Right hand, MT tactile markers
+├── urdf/                               # Six standalone hand models listed above
 └── validation/
     ├── right_joint_limits_20261104.json
     └── right_joint_limits_20261107.json
 ```
 
-URDFs reference meshes via relative paths (`../meshes/...`), so this folder is
-fully self-contained — no ROS package resolution required.
-Unsuffixed URDFs have no tactile markers; `*_mx_touch.urdf` selects MX and
-`*_mt_touch.urdf` selects MT. All three variants share the same physical geometry.
-RViz / MoveIt / urdfpy / PyBullet / Pinocchio all resolve relative
-`<mesh filename>` against the URDF file's directory.
+The URDFs use relative mesh paths (`../meshes/...`). Keep the `urdf/` and `meshes/`
+directories together when copying the package. All three variants share the same physical geometry.
 
 ## Active Joints (21 DoF per Hand)
 

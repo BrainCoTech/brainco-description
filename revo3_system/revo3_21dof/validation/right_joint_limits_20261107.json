@@ -182,9 +182,9 @@
     ]
   },
   "urdf_files": [
-    "revo3_system/urdf/revo3_right.urdf",
-    "revo3_system/urdf/revo3_right_mt_touch.urdf",
-    "revo3_system/urdf/revo3_right_mx_touch.urdf",
+    "revo3_system/revo3_21dof/urdf/BC_Revo3_URDF_UBR1_V0W0_V100.urdf",
+    "revo3_system/revo3_21dof/urdf/BC_Revo3_URDF_UTR1_V1W1_V100.urdf",
+    "revo3_system/revo3_21dof/urdf/BC_Revo3_URDF_UTR2_V2W2_V100.urdf",
     "revoarm_system/urdf/revoarm_bimanual_revo3.urdf",
     "revoarm_system/urdf/revoarm_bimanual_revo3_mt_touch.urdf",
     "revoarm_system/urdf/revoarm_bimanual_revo3_mx_touch.urdf",

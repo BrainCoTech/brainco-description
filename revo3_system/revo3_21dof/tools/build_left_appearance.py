@@ -15,7 +15,7 @@ import trimesh
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "urdf/revo3_left.urdf"
+SOURCE = ROOT / "urdf/BC_Revo3_URDF_UBL1_V0W0_V100.urdf"
 TARGET = ROOT / "urdf/revo3_left_appearance.urdf"
 OUTPUT = ROOT / "meshes/hands/visual/left_appearance"
 PALETTE = {

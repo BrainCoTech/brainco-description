@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<robot name="revo3_single">
+<robot name="BC_Revo3_URDF_UBR1_V0W0_V100">
   <link name="world" />
   <joint name="right_hand_base_joint" type="fixed">
     <parent link="world" />

@@ -8,14 +8,14 @@
 
 `revo3_system` contains standalone **BrainCo Revo3** dexterous hand assets, organized into two parallel, fully self-contained sub-packages by degree-of-freedom configuration:
 
-- [`revo3_21dof/`](revo3_21dof/README.md): **21-DoF** left and right hands (unsuffixed, MX tactile, and MT tactile variants, plus a reviewed right-hand optimized collision snapshot).
+- [`revo3_21dof/`](revo3_21dof/README.md): **21-DoF** left and right hands in Basic, Touch ML, and Touch MX variants, plus a reviewed right-hand collision snapshot.
 - [`revo3_13dof/`](revo3_13dof/README.md): **13-DoF** (`DBL1` / `DBR1`, `V0W0_V100`) left and right hands with 139 pre-decomposed convex hulls per hand.
 
 ## Version Comparison
 
 | Preview | Package | Active DoF | Finger Structure | Tactile Variants | Canonical URDFs | Collision Geometry | MJCF and USD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
-| <img src="../visualizations/revo3_system/urdf/revo3_left.png" alt="revo3_21dof_left" width="88"><br><img src="../visualizations/revo3_system/urdf/revo3_right.png" alt="revo3_21dof_right" width="88"> | [`revo3_21dof/`](revo3_21dof/README.md) | **21** | Thumb 5 DoF (`CMP/CMR/MCP/PIP/DIP`) + 4 fingers × 4 DoF (`MPR/MCP/PIP/DIP`) | Base, `_mx_touch`, `_mt_touch` | 6 (`revo3_{left,right}{,_mx_touch,_mt_touch}.urdf`) | Backtrim palm + 32 thumb CMR hulls (`v4`) | [Reviewed right snapshot](revo3_21dof/optimized/right_20261027/README.md) (144 hulls, MJCF + USD) |
+| <img src="../visualizations/revo3_system/urdf/BC_Revo3_URDF_UBL1_V0W0_V100.png" alt="Revo3 21-DoF Basic left hand (UBL1)" width="88"><br><img src="../visualizations/revo3_system/urdf/BC_Revo3_URDF_UBR1_V0W0_V100.png" alt="Revo3 21-DoF Basic right hand (UBR1)" width="88"> | [`revo3_21dof/`](revo3_21dof/README.md) | **21** | Thumb 5 DoF (`CMP/CMR/MCP/PIP/DIP`) + 4 fingers × 4 DoF (`MPR/MCP/PIP/DIP`) | Basic, Touch ML, Touch MX | [6 URDFs by SKU](revo3_21dof/README.md#model-files) | Backtrim palm + 32 thumb CMR hulls (`v4`) | [Reviewed right snapshot](revo3_21dof/optimized/right_20261027/README.md) (144 hulls, MJCF + USD) |
 | <img src="../visualizations/revo3_system/urdf/BC_Revo3_URDF_DBL1_V0W0_V100.png" alt="Revo3 13-DoF left hand (DBL1)" width="88"><br><img src="../visualizations/revo3_system/urdf/BC_Revo3_URDF_DBR1_V0W0_V100.png" alt="Revo3 13-DoF right hand (DBR1)" width="88"> | [`revo3_13dof/`](revo3_13dof/README.md) | **13** | Thumb 4 DoF (`CMC/CMR/MCP/DIP`) + Index 3 DoF (`MPR/MCP/DIP`) + Middle/Ring/Little × 2 DoF (`MCP/DIP`) | Base (non-tactile) | 2 ([DBL1](revo3_13dof/urdf/BC_Revo3_URDF_DBL1_V0W0_V100.urdf), [DBR1](revo3_13dof/urdf/BC_Revo3_URDF_DBR1_V0W0_V100.urdf)) | Explicit v7 merged-solid convex hulls (**139 hulls/hand**, ≤ 40 verts/hull, 0 initial self-contacts) | [Generate locally](../CONVERSION.md) |
 
 ## Directory Layout
@@ -28,7 +28,7 @@ revo3_system/
 │   ├── meshes/hands/{visual,collision}/
 │   ├── optimized/right_20261027/       # Reviewed 21-DoF right-hand MJCF/USD snapshot
 │   ├── tools/                          # Appearance generation utility
-│   ├── urdf/                           # 6 canonical URDFs (base / MX / MT × left / right)
+│   ├── urdf/                           # 6 canonical URDFs (Basic / Touch ML / Touch MX × left / right)
 │   └── validation/                     # Joint-limit validation records
 └── revo3_13dof/                        # Revo3 13-DoF (DBL1 / DBR1) left & right hands
     ├── README.md
@@ -55,8 +55,9 @@ python3 revo3_system/revo3_13dof/validation/verify_assets.py
 
 ## Path Migration Note
 
-Existing 21-DoF assets previously located directly under `revo3_system/{urdf,meshes,optimized,tools,validation}/` have been moved intact into `revo3_system/revo3_21dof/`:
+The standalone 21-DoF URDFs now live in `revo3_system/revo3_21dof/urdf/`.
+Use the [model table](revo3_21dof/README.md#model-files) to select the new filename for each hand.
+Update any paths to generated MJCF and USD files to use the same filename stem.
 
-- `revo3_system/urdf/revo3_*.urdf` -> `revo3_system/revo3_21dof/urdf/revo3_*.urdf`
 - `revo3_system/optimized/right_20261027/` -> `revo3_system/revo3_21dof/optimized/right_20261027/`
 - `revo3_system/meshes/hands/` -> `revo3_system/revo3_21dof/meshes/hands/`

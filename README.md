@@ -23,7 +23,7 @@ The repository includes **31 URDF descriptions**, their mesh/texture assets, and
 | System | Description | Included in Git | Generated locally |
 | --- | --- | --- | --- |
 | [`revo2_system`](revo2_system/README.md) | Revo2 left and right dexterous hands | URDF + assets | MJCF, USD |
-| [`revo3_system`](revo3_system/README.md) / [`revo3_21dof`](revo3_system/revo3_21dof/README.md) | Revo3 21-DoF left and right dexterous hands (base / MX / MT) + reviewed right collision snapshot | URDF + assets + right snapshot | MJCF, USD |
+| [`revo3_system`](revo3_system/README.md) / [`revo3_21dof`](revo3_system/revo3_21dof/README.md) | Revo3 21-DoF hands (Basic, Touch ML, Touch MX) and a reviewed right-hand collision snapshot | URDF + assets + right snapshot | MJCF, USD |
 | [`revo3_system`](revo3_system/README.md) / [`revo3_13dof`](revo3_system/revo3_13dof/README.md) | Revo3 13-DoF left and right dexterous hands (`DBL1` / `DBR1`, `V0W0_V100`) with 139 convex hulls per hand | URDF + assets | MJCF, USD |
 | `revoarm_system` | Single-arm and bimanual RevoArm assemblies with Revo2 / Revo3 (21-DoF) hands | URDF + assets | MJCF, USD |
 | `revotron_system` | Single-arm and bimanual RevoTron platform assemblies with Revo3 (21-DoF) hands | URDF + assets | MJCF, USD |
@@ -34,10 +34,11 @@ The repository includes **31 URDF descriptions**, their mesh/texture assets, and
 
 The rendered previews below correspond to the robot description entry points in this repository. `Arm: None` means the model is a standalone dexterous hand with no arm assembly.
 
-- **Revo3 21-DoF** models (`revo3_system/revo3_21dof/`, plus RevoArm and RevoTron assemblies) are available in three variants: unsuffixed files have no tactile markers, `_mx_touch` files include MX markers, and `_mt_touch` files include MT markers.
+- **Revo3 21-DoF** standalone hands use SKU-based filenames. The catalog shows Basic (`UBL1` / `UBR1`). See the [21-DoF model table](revo3_system/revo3_21dof/README.md#model-files) for Touch ML (`UTL1` / `UTR1`) and Touch MX (`UTL2` / `UTR2`).
+- **RevoArm and RevoTron** assemblies retain their existing filenames, including the `_mt_touch` and `_mx_touch` suffixes.
 - **Revo3 13-DoF** models (`revo3_system/revo3_13dof/`) provide standalone left (`DBL1`) and right (`DBR1`) hands with explicit v7 SDF-bounded convex hulls (139 hulls/hand).
 
-MJCF/USD paths in the catalog below are output locations and exist only after running local conversion. Existing 21-DoF previews were rendered from URDF visual geometry in the zero joint configuration (not refreshed for updated MX/MT tactile markers); 13-DoF previews were rendered in the zero joint configuration.
+The previews show the hands at zero joint angles. Generate MJCF and USD locally to create the paths listed below.
 
 ### Standalone Hands
 
@@ -45,8 +46,8 @@ MJCF/USD paths in the catalog below are output locations and exist only after ru
 | --- | --- | --- | --- | --- | --- |
 | <img src="visualizations/revo2_system/urdf/revo2_left.png" alt="revo2_left" width="120"> | URDF: `revo2_system/urdf/revo2_left.urdf`<br>MJCF: `revo2_system/mjcf/revo2_left.xml`<br>USD: `revo2_system/usd/revo2_left.usd` | None | Revo2 | Single hand | Left |
 | <img src="visualizations/revo2_system/urdf/revo2_right.png" alt="revo2_right" width="120"> | URDF: `revo2_system/urdf/revo2_right.urdf`<br>MJCF: `revo2_system/mjcf/revo2_right.xml`<br>USD: `revo2_system/usd/revo2_right.usd` | None | Revo2 | Single hand | Right |
-| <img src="visualizations/revo3_system/urdf/revo3_left.png" alt="revo3_left" width="120"> | URDF: `revo3_system/revo3_21dof/urdf/revo3_left.urdf`<br>MJCF: `revo3_system/revo3_21dof/mjcf/revo3_left.xml`<br>USD: `revo3_system/revo3_21dof/usd/revo3_left.usd` | None | Revo3 (21-DoF) | Single hand | Left |
-| <img src="visualizations/revo3_system/urdf/revo3_right.png" alt="revo3_right" width="120"> | URDF: `revo3_system/revo3_21dof/urdf/revo3_right.urdf`<br>MJCF: `revo3_system/revo3_21dof/mjcf/revo3_right.xml`<br>USD: `revo3_system/revo3_21dof/usd/revo3_right.usd` | None | Revo3 (21-DoF) | Single hand | Right |
+| <img src="visualizations/revo3_system/urdf/BC_Revo3_URDF_UBL1_V0W0_V100.png" alt="Revo3 21-DoF Basic left hand (UBL1)" width="120"> | URDF: [`revo3_system/revo3_21dof/urdf/BC_Revo3_URDF_UBL1_V0W0_V100.urdf`](revo3_system/revo3_21dof/urdf/BC_Revo3_URDF_UBL1_V0W0_V100.urdf)<br>MJCF: `revo3_system/revo3_21dof/mjcf/BC_Revo3_URDF_UBL1_V0W0_V100.xml`<br>USD: `revo3_system/revo3_21dof/usd/BC_Revo3_URDF_UBL1_V0W0_V100.usd` | None | Revo3 (21-DoF, `UBL1`) | Basic | Left |
+| <img src="visualizations/revo3_system/urdf/BC_Revo3_URDF_UBR1_V0W0_V100.png" alt="Revo3 21-DoF Basic right hand (UBR1)" width="120"> | URDF: [`revo3_system/revo3_21dof/urdf/BC_Revo3_URDF_UBR1_V0W0_V100.urdf`](revo3_system/revo3_21dof/urdf/BC_Revo3_URDF_UBR1_V0W0_V100.urdf)<br>MJCF: `revo3_system/revo3_21dof/mjcf/BC_Revo3_URDF_UBR1_V0W0_V100.xml`<br>USD: `revo3_system/revo3_21dof/usd/BC_Revo3_URDF_UBR1_V0W0_V100.usd` | None | Revo3 (21-DoF, `UBR1`) | Basic | Right |
 | <img src="visualizations/revo3_system/urdf/BC_Revo3_URDF_DBL1_V0W0_V100.png" alt="Revo3 13-DoF left hand (DBL1)" width="120"> | URDF: [`revo3_system/revo3_13dof/urdf/BC_Revo3_URDF_DBL1_V0W0_V100.urdf`](revo3_system/revo3_13dof/urdf/BC_Revo3_URDF_DBL1_V0W0_V100.urdf)<br>MJCF: `revo3_system/revo3_13dof/mjcf/BC_Revo3_URDF_DBL1_V0W0_V100.xml`<br>USD: `revo3_system/revo3_13dof/usd/BC_Revo3_URDF_DBL1_V0W0_V100.usd` | None | Revo3 (13-DoF, `DBL1`) | Single hand | Left |
 | <img src="visualizations/revo3_system/urdf/BC_Revo3_URDF_DBR1_V0W0_V100.png" alt="Revo3 13-DoF right hand (DBR1)" width="120"> | URDF: [`revo3_system/revo3_13dof/urdf/BC_Revo3_URDF_DBR1_V0W0_V100.urdf`](revo3_system/revo3_13dof/urdf/BC_Revo3_URDF_DBR1_V0W0_V100.urdf)<br>MJCF: `revo3_system/revo3_13dof/mjcf/BC_Revo3_URDF_DBR1_V0W0_V100.xml`<br>USD: `revo3_system/revo3_13dof/usd/BC_Revo3_URDF_DBR1_V0W0_V100.usd` | None | Revo3 (13-DoF, `DBR1`) | Single hand | Right |
 
@@ -99,7 +100,7 @@ After MJCF generation, the files can be loaded with MuJoCo:
 ```python
 import mujoco
 
-# Standalone Revo3 13-DoF (or 21-DoF: revo3_system/revo3_21dof/mjcf/revo3_left.xml)
+# Standalone Revo3 13-DoF (or 21-DoF: revo3_system/revo3_21dof/mjcf/BC_Revo3_URDF_UBL1_V0W0_V100.xml)
 model = mujoco.MjModel.from_xml_path(
     "revo3_system/revo3_13dof/mjcf/BC_Revo3_URDF_DBL1_V0W0_V100.xml"
 )
@@ -114,7 +115,7 @@ arm_model = mujoco.MjModel.from_xml_path(
 After USD generation, the files can be opened with USD-compatible tools such as `usdview` or loaded in NVIDIA Isaac Sim / Isaac Lab:
 
 ```bash
-usdview revo3_system/revo3_21dof/usd/revo3_left.usd
+usdview revo3_system/revo3_21dof/usd/BC_Revo3_URDF_UBL1_V0W0_V100.usd
 usdview revo3_system/revo3_13dof/usd/BC_Revo3_URDF_DBL1_V0W0_V100.usd
 ```
 
